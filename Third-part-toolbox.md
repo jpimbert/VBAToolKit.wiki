@@ -16,5 +16,11 @@ La sauvegarde du classeur créé ne fonctionne pas en 2007 car la macro essaie d
 
 Installe une entrée dans le _Menu Démarrer_ pour accéder à la documentation, et une _barre d'outils dans l'éditeur VBA_ pour accéder aux fonctions.
 
+[VBAUnit](http://www.c2.com/cgi/wiki?VbaUnit) : framework de test unitaire basé sur JUnit.
+
+VBAUnit est fourni comme un ensemble de _modules VBA_. Il nécessite l'installation de _Microsoft Visual Basic for Applications Extensibility_ dans les références de VBA Editor.
+Il est préférable de configurer la gestion des erreurs sous VBA Outils->Options->General->Arrêt dans le module de classe.
+
+
 La **documentation XML** peut être exploitée dans un navigateur avec le fichier **sample.xsl** qui se trouve dans le dossier de l'application dans ProgramFiles.
 
