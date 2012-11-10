@@ -16,11 +16,13 @@ La sauvegarde du classeur créé ne fonctionne pas en 2007 car la macro essaie d
 
 Installe une entrée dans le _Menu Démarrer_ pour accéder à la documentation, et une _barre d'outils dans l'éditeur VBA_ pour accéder aux fonctions.
 
+La **documentation XML** peut être exploitée dans un navigateur avec le fichier **sample.xsl** qui se trouve dans le dossier de l'application dans ProgramFiles. Ce fichier peut être transformé en HTML avec la commande `xsltproc -o Doc.html /Users/jpimbert/Desktop/sample.xsl /Users/jpimbert/Desktop/Test.xml`
+
 [VBAUnit](http://www.c2.com/cgi/wiki?VbaUnit) : framework de test unitaire basé sur JUnit.
 
 VBAUnit est fourni comme un ensemble de _modules VBA_. Il nécessite l'installation de _Microsoft Visual Basic for Applications Extensibility_ dans les références de VBA Editor.
 Il est préférable de configurer la gestion des erreurs sous VBA Outils->Options->General->Arrêt dans le module de classe.
 
+[Git](http://git-scm.com/download/win) : Le fameux gestionnaire de version
 
-La **documentation XML** peut être exploitée dans un navigateur avec le fichier **sample.xsl** qui se trouve dans le dossier de l'application dans ProgramFiles.
-
+Installé avec tous les outils Unix, permet d'avoir un Git-Bash pour taper les commandes Unix et un Git-Gui pour accéder aux fonctions Git avec un GUI. La méthode préférentielle pour cloner un GitHub sur PC/Windows est le protocole HTTPS. 
