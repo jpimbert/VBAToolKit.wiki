@@ -1,0 +1,1 @@
+Lorsque Les modules de VBAUnit sont mis dans un classeur .XLA dans le dossier AddIns de l'utilisateur, il faut cocher la référence VBAUnit dans les outils VBA pour pouvoir y accéder.
