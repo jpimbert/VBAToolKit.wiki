@@ -15,6 +15,9 @@ Crée une nouvelle fichier et copier toutes les fonctions et les méthodes .
 
 ==> Vérifier l'activation de la référence > Microsoft Visual Basic for applications Extensibility 5.3
 
+***
+
+
 
 
  
