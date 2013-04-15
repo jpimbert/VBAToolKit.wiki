@@ -6,7 +6,7 @@
 Solution :
 Crée une nouvelle fichier et copier toutes les fonctions et les méthodes .
 
-2. ** Lors du premier lancement des tests , apres la création d'un prjet vba** 
+2. ** Lors du premier lancement des tests , après la création d'un nouveau projet vba** 
 
 > Erreur de compilation :Type défini par l'utilisateur non défini
 
