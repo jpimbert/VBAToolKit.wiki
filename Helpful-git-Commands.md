@@ -5,4 +5,4 @@
 4.  tape this command ## `git revert sha -n `
 5.  +- the update will be maded on local repository.
 6. push code to server ## `git push` 
-7.  commit change ## `git comit -m 'the message'`
+7.  commit change ## `git comit -m 'the message' -a`
