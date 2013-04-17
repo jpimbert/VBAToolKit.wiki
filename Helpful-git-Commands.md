@@ -9,7 +9,7 @@
 
 ***
 git useful commands
-1. git status
-2. git add *
-3.git commit -m 'message without space' -a
-3.>  git push
+1. `git status`
+2. `git add *`
+3. `git commit -m 'message without space' -a`
+4. `git push`
