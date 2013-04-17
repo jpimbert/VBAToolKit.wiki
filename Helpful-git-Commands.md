@@ -10,7 +10,7 @@
 ***
 git useful commands 
 
-* 1. `git status`
-* 2. `git add *`
-* 3. `git commit -m 'message without space' -a`
-* 4. `git push`
+* 1. `git status` to get change maded
+* 2. `git add *`  add change to index
+* 3. `git commit -m 'message without space' -a` commit change
+* 4. `git push` publish the new version
