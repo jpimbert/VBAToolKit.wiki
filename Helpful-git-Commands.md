@@ -6,3 +6,10 @@
 5.  +- the update will be maded on local repository.
 6. push code to server ## `git push` 
 7.  commit change ## `git comit -m 'the message without space' -a`
+
+***
+git useful commands
+1. git status
+2. git add *
+3.git commit -m 'message without space' -a
+3.>  git push
