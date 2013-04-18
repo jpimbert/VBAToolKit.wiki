@@ -6,6 +6,7 @@
 ### Activer la référence à l'extension VBA
 ## Importer VBAUnit
 ## Créer le repository GIT
+## Supprimer la constante pathTest
 
 # Problèmes d'architecture
 ## Gestion des configurations (Test, Production)
