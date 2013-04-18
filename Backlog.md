@@ -1,6 +1,4 @@
-
 # Créer un projet
-
 ## Créer les dossiers (fait)
 ### Tester la non-création du projet dans un dossier non accessible en écriture
 ## Créer le fichier Excel
@@ -14,3 +12,22 @@
 ## Livraison/Installation de VBAToolKit
 
 # Ajouter une configuration
+## Le nom du projet dans Excel dépend du nom de la configuration
+
+# Ajouter un Module
+## Type (Module, classe, formulaire), Nom
+
+# Modifier une configuration
+
+# Supprimer un module
+
+# Supprimer une configuration
+
+# Préparer une installation
+
+# Exporter tous les modules d'une configuration
+## Git Commit
+
+# Importer les modules d'une configuration
+
+# Créer une classe Tester à partir du Template
