@@ -17,8 +17,12 @@ Crée une nouvelle fichier et copier toutes les fonctions et les méthodes .
 
 ***
 
-workbooks and git :
+
+# workbooks and git :
+
+
 Prb 1 : we can't commit an open workbook , we must close it before commit changes .
+
 
 Sol 1 :
 
