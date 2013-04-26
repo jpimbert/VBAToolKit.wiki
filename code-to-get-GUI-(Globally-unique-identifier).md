@@ -13,9 +13,7 @@ Discussion: This code is useful for determining specific information which can b
 
 `
 Option Explicit 
- 
-Sub ListReferencePaths() 
- 
+ Sub ListReferencePaths() 
     On Error Resume Next 
     Dim i As Long 
     With ThisWorkbook.Sheets(1) 
