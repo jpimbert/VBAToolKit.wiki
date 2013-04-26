@@ -16,17 +16,19 @@ Discussion: This code is useful for determining specific information which can b
 
 `
 			
+
 Option Explicit
 
 
 Sub ListReferencePaths()
 
 
-     'Macro purpose:  To determine full path and Globally Unique Identifier (GUID)
 
-     'to each referenced library.  Select the reference in the Tools\References
+     Macro purpose:  To determine full path and Globally Unique Identifier (GUID)
 
-     'window, then run this code to get the information on the reference's library
+     to each referenced library.  Select the reference in the Tools\References
+
+     window, then run this code to get the information on the reference s library
 
 
      
