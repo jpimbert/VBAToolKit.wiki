@@ -18,7 +18,7 @@ Option Explicit
 Sub ListReferencePaths() 
      Macro purpose:  To determine full path and Globally Unique Identifier (GUID)
      to each referenced library.  Select the reference in the Tools\References
-     window, then run this code to get the information on the reference's library
+     window, then run this code to get the information on the reference s library
      
     On Error Resume Next 
     Dim i As Long 
