@@ -14,7 +14,8 @@ Discussion: This code is useful for determining specific information which can b
 ***
 
 
-`			
+`
+			
 Option Explicit 
  
 Sub ListReferencePaths() 
@@ -38,4 +39,5 @@ Sub ListReferencePaths()
     Next i 
     On Error Goto 0 
 End Sub 
+
  `
