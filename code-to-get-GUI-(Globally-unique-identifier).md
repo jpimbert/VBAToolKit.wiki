@@ -11,8 +11,9 @@ Discussion: This code is useful for determining specific information which can b
 
 ***
 
-`
-Option Explicit 
+
+ 
+`Option Explicit 
  Sub ListReferencePaths() 
     On Error Resume Next 
     Dim i As Long 
@@ -30,7 +31,6 @@ Option Explicit
         End With 
     Next i 
     On Error Goto 0 
-End Sub 
-`
+End Sub`
 
 ***
