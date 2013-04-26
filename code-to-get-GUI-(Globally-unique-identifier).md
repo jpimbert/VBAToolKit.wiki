@@ -15,8 +15,7 @@ Discussion: This code is useful for determining specific information which can b
      Macro purpose:  To determine full path and Globally Unique Identifier (GUID)
      to each referenced library.  Select the reference in the Tools\References
      window, then run this code to get the information on the reference s library
-
-Option Explicit 
+`Option Explicit 
 
 Sub ListReferencePaths() 
     On Error Resume Next 
@@ -38,6 +37,7 @@ Sub ListReferencePaths()
 
 
 End Sub 
+`
 
 
 
