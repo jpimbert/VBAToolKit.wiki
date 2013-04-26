@@ -1,7 +1,7 @@
-Source : http://www.vbaexpress.com/kb/getarticle.php?kb_id=278
+Source : [http://www.vbaexpress.com/](http://www.vbaexpress.com/kb/getarticle.php?kb_id=278)
 
 
-Author : Ken Puls
+Author : [Ken Puls](http://www.vbaexpress.com/forum/member.php?u=573)
 
 ***
 
