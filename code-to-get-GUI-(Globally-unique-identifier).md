@@ -13,6 +13,8 @@ Discussion: This code is useful for determining specific information which can b
 
 ***
 `		
+
+
 Option Explicit 
 Sub ListReferencePaths() 
      Macro purpose:  To determine full path and Globally Unique Identifier (GUID)
@@ -36,6 +38,8 @@ Sub ListReferencePaths()
     Next i 
     On Error Goto 0 
 End Sub 
+
+
 
 `
 ***
