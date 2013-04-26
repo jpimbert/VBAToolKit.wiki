@@ -16,7 +16,7 @@ Discussion: This code is useful for determining specific information which can b
      to each referenced library.  Select the reference in the Tools\References
      window, then run this code to get the information on the reference s library
 `		
-
+`
 Option Explicit 
 
 Sub ListReferencePaths() 
