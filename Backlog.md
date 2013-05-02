@@ -1,6 +1,7 @@
 # Créer un projet
 ## Créer les dossiers (fait)
 ### Tester la non-création du projet dans un dossier non accessible en écriture
+### Mettre le code de réinitialisation dans TearDown
 ## Créer le fichier Excel
 ### Modifier la fonction TestXlaFileCreated de la classe vtkCreateProjectTester
 Nom = TestExcelFileCreated
