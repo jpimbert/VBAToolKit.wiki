@@ -11,6 +11,8 @@ Faire un test
 ### Activer la référence à l'extension VBA
 Mettre le test dans CreateProjectTester
 ## Importer VBAUnit
+### Initialiser un tableau Excel avec la liste des modules VBAUnit
+### Exporter les modules VBAUnit du projet VBAToolKit vers le dossier Source/VbaUnit du projet en cours de création
 ## Créer le repository GIT
 ## Supprimer la constante pathTest
 
