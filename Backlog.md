@@ -2,6 +2,10 @@
 ## Créer les dossiers (fait)
 ### Tester la non-création du projet dans un dossier non accessible en écriture
 ## Créer le fichier Excel
+### Modifier la fonction TestXlaFileCreated de la classe vtkCreateProjectTester
+Nom = TestExcelFileCreated
+
+Supprimer les lignes contenant returnValue2
 ### Nommer le projet dans le fichier Excel
 ### Activer la référence à l'extension VBA
 ## Importer VBAUnit
