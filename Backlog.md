@@ -11,10 +11,16 @@ Faire un test
 ### Activer la référence à l'extension VBA
 Mettre le test dans CreateProjectTester
 ## Importer VBAUnit
-### Initialiser un tableau Excel avec la liste des modules VBAUnit
+### Initialiser un tableau Excel avec la liste des modules VBAUnit (configuration de Test)
 ### Exporter les modules VBAUnit du projet VBAToolKit vers le dossier Source/VbaUnit du projet en cours de création
+### Importer la configuration de Test (incluant VBAUnit) dans le projet courant (en effaçant les éventuels modules du même nom)
 ## Créer le repository GIT
-## Supprimer la constante pathTest
+On suppose que Git est initialisé lors de l'installation de VBAToolKit
+
+La création du repository est 'git init' puis 'git add' du fichier XLS créé et des modules VBAUnit
+### Tester la création du repository Git
+### Créer les fichiers logs de Git dans un dossier Logs
+## Supprimer la constante pathTest (fait)
 
 # Problèmes d'architecture
 ## Gestion des configurations (Test, Production)
