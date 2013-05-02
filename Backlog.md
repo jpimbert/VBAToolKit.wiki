@@ -26,11 +26,18 @@ La création du repository est 'git init' puis 'git add' du fichier XLS créé e
 ## Gestion des configurations (Test, Production)
 ## Livraison/Installation de VBAToolKit
 
-# Ajouter une configuration
-## Le nom du projet dans Excel dépend du nom de la configuration
-
 # Ajouter un Module
 ## Type (Module, classe, formulaire), Nom
+
+# Préparer une installation
+
+# Exporter tous les modules d'une configuration
+## Git Commit
+
+# Importer les modules d'une configuration
+
+# Ajouter une configuration
+## Le nom du projet dans Excel dépend du nom de la configuration
 
 # Modifier une configuration
 
