@@ -7,7 +7,9 @@ Nom = TestExcelFileCreated
 
 Supprimer les lignes contenant returnValue2
 ### Nommer le projet dans le fichier Excel
+Faire un test
 ### Activer la référence à l'extension VBA
+Mettre le test dans CreateProjectTester
 ## Importer VBAUnit
 ## Créer le repository GIT
 ## Supprimer la constante pathTest
