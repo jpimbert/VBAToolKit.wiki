@@ -60,3 +60,5 @@ La création du repository est 'git init' puis 'git add' du fichier XLS créé e
 # Gérer les tags de version dans les noms de fichiers et constantes internes
 
 # Faire un module de mise à jour automatique ou à la demande
+
+# Ajouter une interface permettant de sélectionner les tests unitaires à exécuter
