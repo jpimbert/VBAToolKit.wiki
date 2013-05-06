@@ -1,6 +1,7 @@
 # Créer un projet
 ## Créer les dossiers (fait)
-### Tester la non-création du projet dans un dossier non accessible en écriture
+### Tester la non-création du projet dans un dossier non accessible en écriture (abandonné)
+Trop complexe en VBA de modifier l'objet FileSystem, Il n'y a pas d'attribut en Windows permettant de protéger un dossier en écriture
 ### Mettre le code de réinitialisation dans TearDown
 ## Créer le fichier Excel
 ### Modifier la fonction TestXlaFileCreated de la classe vtkCreateProjectTester
@@ -21,6 +22,7 @@ On suppose que Git est initialisé lors de l'installation de VBAToolKit
 La création du repository est 'git init' puis 'git add' du fichier XLS créé et des modules VBAUnit
 ### Tester la création du repository Git
 ### Créer les fichiers logs de Git dans un dossier Logs
+### Créer un fichier .gitignore à la racine du projet qui contient Tests/ et GitLogs/
 ## Supprimer la constante pathTest (fait)
 
 # Problèmes d'architecture
@@ -54,3 +56,7 @@ La création du repository est 'git init' puis 'git add' du fichier XLS créé e
 # Importer les modules d'une configuration
 
 # Créer une classe Tester à partir du Template
+
+# Gérer les tags de version dans les noms de fichiers et constantes internes
+
+# Faire un module de mise à jour automatique ou à la demande
