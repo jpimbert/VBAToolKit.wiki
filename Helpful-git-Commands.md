@@ -15,3 +15,9 @@ git useful commands
 * 3. `git commit -m 'message without space' -a` commit change
 * 4. `git push` publish the new version
 
+
+***
+remove commit
+
+* 1. `git reset --hard HEAD~1`
+* 2. `git push -f`
