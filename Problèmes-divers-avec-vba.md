@@ -27,5 +27,23 @@ Prb 1 : we can't commit an open workbook , we must close it before commit change
 Sol 1 :
 
 
+***
 
+## Use "dir" command 
+when we assign a command line that contains a dir , the compiler takes on the last assignment consideration and not the var.
+exemple :
+
+```
+
+ S1 = Dir(path1 , vbdirectory)
+ S2 = Dir(path2 , vbdirectory)
+
+Do While S1 <> ""
+Debug.Print S1
+loop
+
+result : S2 files name
+`
+
+Normally , we will run through S1 , but, the function does the course of the last directory that use the "dir" command. 
  
