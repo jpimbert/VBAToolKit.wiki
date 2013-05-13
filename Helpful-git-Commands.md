@@ -11,8 +11,7 @@
 git useful commands 
 
 * 1. `git status` to get change maded
-* 2. `git add *`  add change to index
-* 3. `git commit -m 'message without space' -a` commit change
+* 2. `git commit -m "message without space" -a` commit change and index files
 * 4. `git push` publish the new version
 
 
