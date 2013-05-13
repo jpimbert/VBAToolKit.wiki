@@ -35,6 +35,8 @@ La création du repository est 'git init' puis 'git add' du fichier XLS créé e
 # Préparer une installation
 
 # Exporter tous les modules d'une configuration
+## N'exporter que les modules modifiés
+Piste : Utiliser la propriété Saved de VBComponent, et identifier les modules à exporter dans la méthode WorkBook_BeforeSave du fichier Excel contenant le projet
 ## Git Commit
 
 # Importer les modules d'une configuration
