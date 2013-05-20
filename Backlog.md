@@ -15,6 +15,7 @@ Mettre le test dans CreateProjectTester
 ## Importer VBAUnit
 ### Initialiser un tableau Excel avec la liste des modules VBAUnit (configuration de Test)
 ### Exporter les modules VBAUnit du projet VBAToolKit vers le dossier Source/VbaUnit du projet en cours de création
+La liste doit contenir le nom de chaque module, et le chemin complet du fichier pour import/export
 ### Importer la configuration de Test (incluant VBAUnit) dans le projet courant (en effaçant les éventuels modules du même nom)
 ## Créer le repository GIT
 On suppose que Git est initialisé lors de l'installation de VBAToolKit
