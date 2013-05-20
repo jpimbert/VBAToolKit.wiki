@@ -46,6 +46,9 @@ Piste : Utiliser la propriété Saved de VBComponent, et identifier les modules 
 
 # Modifier une configuration
 
+# Activer les références dans le fichier Delivery
+Les mêmes références que dans le fichier de projet
+
 # Supprimer un module
 
 # Supprimer une configuration
