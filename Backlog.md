@@ -43,6 +43,7 @@ Piste : Utiliser la propriété Saved de VBComponent, et identifier les modules 
 
 # Ajouter une configuration
 ## Le nom du projet dans Excel dépend du nom de la configuration
+## Le plus simple est de créer une configuration en clonant une configuration existante
 
 # Modifier une configuration
 
