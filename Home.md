@@ -4,3 +4,5 @@ VbaToolkit is an open-source project whose main functions will be performed in [
 
 This framework is designed to automate repetitive activities done by vba-excel developers , facilitate the integration of VbaUnit(the tools used to perform unit tests) and to interact with  GitHub (make commit , initilize a new repesitory).
 
+[1. how to install and use vbatoolkit ?](https://github.com/jpimbert/VBAToolKit/wiki/VbaToolKit-SetUp)
+
