@@ -1,6 +1,21 @@
-To install vbatoolkit user have only to open vbatoolkit workbooks , there a new toolbar wil be added to the vba ide and to the excel inteface .
+To install vbatoolkit, user have only to open vbatoolkit workbooks , then a new toolbar will be added to vba and to the excel interface .
 
-Vbatoolkit use VBA resources and execute Github commands ,that's why user must set **the environment variable** .
+Vbatoolkit use VBA resources and execute some Github commands to initilize a local git repository ,that's why  **the environment variable** must be defined .
 
-by default git ask user to set envirenement variable when user install gitGui.
-![github install](http://www.google.fr/imgres?imgurl=http://z-e-r-o.in/wp-content/uploads/2013/03/tortoisegit02.png&imgrefurl=http://z-e-r-o.in/guides/tortoisegit-visual-guide&usg=__hYBJD1YZblj1NRygNgyGiudRb6M=&h=385&w=503&sz=25&hl=fr&start=0&sig2=NCw_TxLhi-JeNnHExBQlLQ&zoom=1&tbnid=sd7C6vlMYdzqpM:&tbnh=140&tbnw=184&ei=w2u-UdAGsd3tBtzEgOgP&itbs=1&iact=hc&vpx=4&vpy=160&dur=1224&hovh=196&hovw=257&tx=96&ty=114&page=1&ndsp=6&ved=1t:429,r:0,s:0,i:61)
+if user select first option like in the exemple below , **he must add manually the envirenment variable** ;
+
+when user install git on his computer , install wizard ask user if he wanna to add envirenement variable :
+![install](http://z-e-r-o.in/wp-content/uploads/2013/03/tortoisegit02.png)
+
+**add manually the envirenment variable**
+
+1. Right-click on My Computer, and then click Properties.
+2. Click the "Advanced" or "Advanced system parameter"  *depending on the version of Windows
+3. Click Environment Variables.
+4. search variables nammed Path in systeme variables .
+5. Click on modify button.
+6. now we will define path of variable , for exemple git was installed in " C:\Program Files\Git" , then i wil write ";C:\Program Files\Git\cmd" folowing path list.
+
+![gitpath](http://s17.postimg.org/4kbszfacf/gitpath.jpg)
+7. click ok to save changes and to close windows. 
+7. now open prompt and write git to check if envirenement was added successfully.
