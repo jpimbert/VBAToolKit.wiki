@@ -17,5 +17,5 @@ when user install git on his computer , install wizard ask user if he wanna to a
 6. now we will define path of variable , for exemple git was installed in " C:\Program Files\Git" , then i wil write ";C:\Program Files\Git\cmd" folowing path list.
 
 ![gitpath](http://s17.postimg.org/4kbszfacf/gitpath.jpg)
-7. click ok to save changes and to close windows. 
-7. now open prompt and write git to check if envirenement was added successfully.
+7. click ok to save changes and to close windows.  
+8. now open prompt and write "git" to check if envirenement variable was added successfully.
