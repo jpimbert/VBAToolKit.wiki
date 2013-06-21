@@ -47,3 +47,8 @@ result : S2 files name
 
 Normally , we will run through S1 , but, the function does the course of the last directory that use the "dir" command. 
  
+
+***
+
+problem : when we create a local repository we use shell command , commands wil create 2 processus how will use folder and don't allow us to delete folder , processus nammed "conhost.exe" , "cmd.exe"
+solution :Shell("cmd.exe /k  TASKKILL /IM cmd.exe")
