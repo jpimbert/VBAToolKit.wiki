@@ -55,3 +55,9 @@ problem : when we create a local repository we use shell commands . every comman
 
 solution : 
 `Shell("cmd.exe /k  TASKKILL /IM cmd.exe")` 
+
+***
+
+problem : When Shell commands are included in VBA Unit Tests, these tests crashes with a VBA error
+
+workaround : `Application.Wait (Now + TimeValue("0:00:01"))` after the Shell Command call.
