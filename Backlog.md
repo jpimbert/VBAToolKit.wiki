@@ -69,3 +69,5 @@ Les mêmes références que dans le fichier de projet
 # Faire un module de mise à jour automatique ou à la demande
 
 # Ajouter une interface permettant de sélectionner les tests unitaires à exécuter
+
+# Ajouter des fonctions utilitaires, par exemple pour les tests
