@@ -8,6 +8,9 @@ This framework is designed to automate repetitive activities done by vba-excel d
 
 ----------
 
+- 3 niveaux : VBAToolKit (VTK), Projet géré sous VTK, Utilisateur du projet créé avec VTK
+
 - Import/Export des modules VBA sous forme de fichiers textes pour gestion avec Git
 - Faciliter le TDD
+- Gérer au moins 2 configurations (Développement et Production)
 
