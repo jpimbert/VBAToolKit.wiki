@@ -6,3 +6,7 @@ This framework is designed to automate repetitive activities done by vba-excel d
 
 [1. how to install and use vbatoolkit ?](https://github.com/jpimbert/VBAToolKit/wiki/VbaToolKit-SetUp)
 
+----------
+
+- Import/Export des modules VBA sous forme de fichiers textes pour gestion avec Git
+
