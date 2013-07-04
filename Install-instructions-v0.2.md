@@ -4,7 +4,7 @@
 3. MZTools 3.0 (optionnal)
 
 ## GIT
-VBA Toolkit uses git for versioning : if you don't already have it on your computer, you have to install it.
+VBA Toolkit uses git for versioning : if you don't already have it on your computer, you have to install it.  
 You can download the executable Setup file from 
 http://git-scm.com/download/win
 
