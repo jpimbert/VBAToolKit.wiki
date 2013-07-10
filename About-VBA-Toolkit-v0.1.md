@@ -10,7 +10,7 @@ VBAToolkit aims to solve this problem via the intelligent and automatic use of t
 
 **Allowing versioning**  
 As modules are stored separately, consistent versioning is made possible. 
-Though, VBATookit does not integrate any versioning system ; using a third party software such as Git in the project directory is a good option.
+Though, VBATookit does not integrate any versioning system ; using a third party software such as Git in the project directory is the way.
 
 **Facilitating Test Driven Development**  
 VBAToolkit integrates the open-source unit-testing VBAUnit framework, to encourage and facilitate this healthy development method.
