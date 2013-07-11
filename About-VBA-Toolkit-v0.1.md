@@ -1,15 +1,13 @@
 VBAToolkit is an open-source framework aiming to ease the development of quality VBA code.  
-It is designed to be used as a tool on the developer's machine to create and manage a VBA project.  
+It is designed to be used as a tool on the developer's machine to create and manage a VBA project (only Excel at the moment).  
   
 Its features include :  
   
-**Automatic management of modules**  
-Currently, its main feature is to ease the separate management of the modules in a VBA project.  
-In a classic VBA project, the source code of a module is not available separately : all modules are included in the same file. This process makes common development practices such as consistent versioning difficult to implement.  
-VBAToolkit aims to solve this problem via the intelligent and automatic use of the import/export functions to store and manipulate modules separately.
+**Management of configurations**  
+Currently, its main feature is to ease the management of different configurations of a VBA project. Mainly a configuration for delivery to the end user, and a configuration for development purpose. The second one contains test modules not included in the first one.
 
 **Allowing versioning**  
-As modules are stored separately, consistent versioning is made possible. 
+VBA modules are stored separately in text files, consistent versioning is made possible. 
 Though, VBATookit does not integrate any versioning system ; using a third party software such as Git in the project directory is the way.
 
 **Facilitating Test Driven Development**  
