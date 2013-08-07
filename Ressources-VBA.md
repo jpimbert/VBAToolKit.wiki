@@ -1,3 +1,9 @@
 [Documentation en ligne de Microsoft](http://msdn.microsoft.com/en-us/library/office/) puis descendre dans "Microsoft Office 2003/Office 2003/VBA Language Reference/Microsoft Excel Visual Basic Reference/Reference"
 
+[Le tutoriel de Pearson pour les événements Excel](http://www.cpearson.com/excel/Events.aspx)
+
+[Un tutoriel pour la création d'un Add In Excel](http://www.ozgrid.com/VBA/excel-add-in-create.htm)
+
+[Et un autre Tutoriel pour les Add-Ins](http://msexcel-tips.blogspot.fr/2012/05/excel-add-in-xla-xlam.html)
+
 [Liste des ID de menus et de commandes de menu](http://support.microsoft.com/default.aspx?scid=kb;%5BLN%5D;Q213552)
