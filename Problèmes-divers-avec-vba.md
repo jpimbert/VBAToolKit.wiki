@@ -1,63 +1,39 @@
-1. **Problème : lors de l’ouverture du fichier .xslm**
- 
-> Excel a rencontré des erreurs pendant l'enregistrement , mais a toutefois pu effectuer un enregistrement minimal du fichier sous c:\........\appdata\Roaming\Microsoft\excel\XL2C0a.Xlsb
+## Severe Crash of Excel
 
-**Le fichier est endommager**
+**Problem** : During programming, it is possible to experience a severe crash and get a corrupted Excel File after the crash.
 
-Solution :
-Crée une nouvelle fichier et copier toutes les fonctions et les méthodes .
+**Solution** : Restart from an older Excel file (from a previous commit) and reimport modified modules.
 
-***
+## Unexplainable Compilation Error
 
-2. ** Lors du premier lancement des tests , après la création d'un nouveau projet vba** 
+**Problem** : At first run of automatic tests, the error message "undefined user type" appears
 
-> Erreur de compilation :Type défini par l'utilisateur non défini
+**Solution 1** : Activate the reference *Microsoft Visual Basic for applications Extensibility 5.3*
 
-==> Vérifier l'activation de la référence > Microsoft Visual Basic for applications Extensibility 5.3
+**Solution 2** : Run *Prep* again before *Run*
 
-***
+## Impossible to delete a file with *Kill*
 
+**Problem** : When using *Dir* to browse a folder tree, it is sometimes impossible to delete a file with *Kill*
 
-# workbooks and git :
+**Solution** : Use the *Dir* command to browse another directory before applying the *Kill* command. When browsing a directory with *Dir*, this directory is frozen and it's impossible to modify its content.
 
+## Impossible to delete a file after git initialization during tests  
 
-Prb 1 : we can't commit an open workbook , we must close it before commit changes .
+**Problem** : When we create a local repository we use shell commands. Every command will create 2 processes that will be related with folders and don't allow tests to delete them, these processes are named "conhost.exe" and "cmd.exe".
 
+**Solution** : Kill the processes with `Shell("cmd.exe /k  TASKKILL /IM cmd.exe")` 
 
-Sol 1 :
+## Unit tests crash hen using Git
 
+**Problem** : When Shell commands are included in VBA Unit Tests, these tests crashes with a VBA error
 
-***
+**Workaround** : `Application.Wait (Now + TimeValue("0:00:01"))` after the Shell Command call.
 
-## Use "dir" command 
-when we assign a command line that contains a dir , the compiler takes on the last assignment consideration and not the var.
-exemple :
+## Double defined functions in VBAToolKit and VBAToolKit_DEV
 
-```
+**Problem** : We use VBAToolKit to manage the VBAToolKit_DEV project with contains the next version of VBAToolKit. We have to be sure to use the current version of each module for project management and the last version for project test.
 
- S1 = Dir(path1 , vbdirectory)
- S2 = Dir(path2 , vbdirectory)
+**Solution 1** : Does nothing ! By default the called function is the one located in the same module then in the same project than the caller.
 
-Do While S1 <> ""
-Debug.Print S1
-loop
-
-result : S2 files name
-`
-
-Normally , we will run through S1 , but, the function does the course of the last directory that use the "dir" command. 
- ```
-
-***
-
-problem : when we create a local repository we use shell commands . every command will create 2 processus that will be related with folders and don't allow tests to delete it , processus nammed "conhost.exe" , "cmd.exe"
-
-
-solution : 
-`Shell("cmd.exe /k  TASKKILL /IM cmd.exe")` 
-
-***
-
-problem : When Shell commands are included in VBA Unit Tests, these tests crashes with a VBA error
-
-workaround : `Application.Wait (Now + TimeValue("0:00:01"))` after the Shell Command call.
+**Solution 2** : Fully qualify the called Functions with *ProjectName.ModuleName.FunctionName*. This solution implies to have different versions of certain modules for Test and for Delivery.
