@@ -7,3 +7,5 @@
 [Et un autre Tutoriel pour les Add-Ins](http://msexcel-tips.blogspot.fr/2012/05/excel-add-in-xla-xlam.html)
 
 [Liste des ID de menus et de commandes de menu](http://support.microsoft.com/default.aspx?scid=kb;%5BLN%5D;Q213552)
+
+[AddIn Excel 2007 pour visualiser les icônes utilisables dans les boutons](http://www.microsoft.com/en-us/download/details.aspx?id=11675)
