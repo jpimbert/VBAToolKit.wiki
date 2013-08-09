@@ -11,3 +11,5 @@
 [AddIn Excel 2007 pour visualiser les icônes utilisables dans les boutons](http://www.microsoft.com/en-us/download/details.aspx?id=11675)
 
 [Liste des FaceID des images de bouton utilisables en Excel 2003](http://fring.developpez.com/vba/excel/faceid/)
+
+[Comment prendre en compte les événements de barre d'outils spécifiques dans l'éditeur VBA](http://www.cpearson.com/excel/VbeMenus.aspx)
