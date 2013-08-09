@@ -37,3 +37,9 @@
 **Solution 1** : Does nothing ! By default the called function is the one located in the same module then in the same project than the caller.
 
 **Solution 2** : Fully qualify the called Functions with *ProjectName.ModuleName.FunctionName*. This solution implies to have different versions of certain modules for Test and for Delivery.
+
+## Impossible to remove a Module with *VBComponents.Remove* method
+
+**Problem** : It's a known problem of VBA. The problem is when importing a module with the same name ; VBA creates a copy with a new name.
+
+**Workaround** : If the module already exists before import, read the lines of code and replace the existing ones instead of import the file.
