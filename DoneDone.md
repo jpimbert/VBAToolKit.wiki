@@ -1,4 +1,4 @@
-Code terminé
+Code terminé (licence incluse, commentaires complets, TODOs, Warnings)
 
 Tests complets et tous OK
 
