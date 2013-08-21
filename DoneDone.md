@@ -13,3 +13,5 @@ Wiki mis à jour (Conception, Trucs, Backlog, DoneDone)
 Procédure d'installation mise à jour (dans Wiki)
 
 Manuel d'utilisation mis à jour (dans Wiki)
+
+Version Delivery Mise à Jour et Testée
