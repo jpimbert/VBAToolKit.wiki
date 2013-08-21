@@ -1,6 +1,8 @@
 Code terminé (licence incluse, commentaires complets, TODOs, Warnings)
 
-Tests complets et tous OK
+Règles de gestion des erreurs appliquées
+
+Tests complets (notamment tous les cas d'erreurs) et tous OK
 
 Code et tests revus
 
