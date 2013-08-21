@@ -84,7 +84,7 @@ calledcalledErr:
     Exit Sub
 End Sub
 ```
-will display to the user `"Error 6666 in 'Sub called' : Something went wrong"`.
+will display to the user `"Error 6666 in 'Sub called' : Something went wrong."`.
 
   
 Please note that this mechanism has not yet been implemented in the entire project.
