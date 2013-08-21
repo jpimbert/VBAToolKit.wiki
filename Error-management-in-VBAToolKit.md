@@ -78,7 +78,7 @@ End Sub
 
 Public Sub calledcalled
     On Error GoTo calledcalledErr
-    err.Raise 3600,"'Sub calledcalled'", "dummy error"
+    err.Raise 3600,"'Sub calledcalled'", "cryptic error"
 calledcalledErr:
     err.Raise err.Number, err.Source, err.Description
     Exit Sub
