@@ -1,46 +1,41 @@
 # Créer un projet
 ## Créer les dossiers (fait)
-### Tester la non-création du projet dans un dossier non accessible en écriture (abandonné)
-Trop complexe en VBA de modifier l'objet FileSystem, Il n'y a pas d'attribut en Windows permettant de protéger un dossier en écriture
-### Mettre le code de réinitialisation dans TearDown
-## Créer le fichier Excel
-### Modifier la fonction TestXlaFileCreated de la classe vtkCreateProjectTester
-Nom = TestExcelFileCreated
-
-Supprimer les lignes contenant returnValue2
+## Créer les fichiers Excel (fait)
 ### Nommer le projet dans le fichier Excel
-Faire un test
 ### Activer la référence à l'extension VBA
-Mettre le test dans CreateProjectTester
-## Importer VBAUnit
-### Initialiser un tableau Excel avec la liste des modules VBAUnit (configuration de Test)
-### Exporter les modules VBAUnit du projet VBAToolKit vers le dossier Source/VbaUnit du projet en cours de création
-La liste doit contenir le nom de chaque module, et le chemin complet du fichier pour import/export
-### Importer la configuration de Test (incluant VBAUnit) dans le projet courant (en effaçant les éventuels modules du même nom)
-## Créer le repository GIT
+## Importer VBAUnit (PAS FAIT)
+### Initialiser un tableau Excel avec la liste des modules VBAUnit (fait)
+### Exporter les modules VBAUnit du projet VBAToolKit vers le dossier Source/VbaUnit du projet en cours de création (PAS FAIT)
+### Importer la configuration de Test (incluant VBAUnit) dans le projet courant (PAS FAIT)
+## Créer le repository GIT (presque fait)
 On suppose que Git est initialisé lors de l'installation de VBAToolKit
 
 La création du repository est 'git init' puis 'git add' du fichier XLS créé et des modules VBAUnit
 ### Tester la création du repository Git
 ### Créer les fichiers logs de Git dans un dossier Logs
-### Créer un fichier .gitignore à la racine du projet qui contient Tests/ et GitLogs/
+### Créer un fichier .gitignore à la racine du projet qui contient Tests/ et GitLogs/ et ~*
 ## Supprimer la constante pathTest (fait)
 
 # Problèmes d'architecture
-## Gestion des configurations (Test, Production)
-## Livraison/Installation de VBAToolKit
+## Gestion des configurations (Test, Production) - FAIT
+## Livraison/Installation de VBAToolKit - FAIT à documenter dans le WiKi + Manuel d'utilisation
 
-# Ajouter un Module
-## Type (Module, classe, formulaire), Nom
+# Exporter les modules du projet modifiés à la volée lors d'une sauvegarde
+Piste : Utiliser la propriété Saved de VBComponent, et identifier les modules à exporter dans la méthode WorkBook_BeforeSave du fichier Excel contenant le projet.
 
-# Préparer une installation
+Pas de Git Commit.
 
-# Exporter tous les modules d'une configuration
-## N'exporter que les modules modifiés
-Piste : Utiliser la propriété Saved de VBComponent, et identifier les modules à exporter dans la méthode WorkBook_BeforeSave du fichier Excel contenant le projet
-## Git Commit
+Demander pour les modules du projet qui ne serait pas déclarés dans vtkConfiguration ? Si oui il faut les déclarer à la volée, ou bien une fonction séparée pour les ajouter avant, et dans l'export il n'y a qu'un avertissement. 
 
 # Importer les modules d'une configuration
+Fait en partie, pour la version Delivery de VBAToolKit
+
+# (technique) Représenter vtkConfiguration sous forme de XML
+* il faudrait compléter la configuration pour pouvoir se passer de gérer les Excels sous Git (Title, Comment, ReferencesGUID, ...)
+* Ce serait une version 2.0 de vtkConfiguration, il faudra tester la compatibilité ascendante (garder des templates de tests dans les deux versions) - inutile en fait mais permettra de mettre au point le procédé de compatibilité ascendante
+
+# Ajouter un Module
+Type (Module, classe, formulaire), Nom
 
 # Ajouter une configuration
 ## Le nom du projet dans Excel dépend du nom de la configuration
@@ -55,19 +50,13 @@ Les mêmes références que dans le fichier de projet
 
 # Supprimer une configuration
 
-# Préparer une installation
-
-# Exporter tous les modules d'une configuration
-## Git Commit
-
-# Importer les modules d'une configuration
-
 # Créer une classe Tester à partir du Template
 
-# Gérer les tags de version dans les noms de fichiers et constantes internes
+# Gérer les tags de version dans les noms de fichiers et constantes internes (??)
 
 # Faire un module de mise à jour automatique ou à la demande
 
 # Ajouter une interface permettant de sélectionner les tests unitaires à exécuter
 
 # Ajouter des fonctions utilitaires, par exemple pour les tests
+Dans une Lib vtkLib et/ou vtkTestLib qui serait intégrée au projet à sa création.
