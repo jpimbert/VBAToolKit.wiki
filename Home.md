@@ -1,16 +1,28 @@
-Welcome to the VBAToolKit wiki!
+Welcome to the VBAToolKit Wiki!
 
-VbaToolkit is an open-source project whose main functions will be performed in [Jpi-Conseil](http://www.jpi-conseil.fr/) by [Mr .Jean-Pierre Imbert](https://github.com/jpimbert) and [Lahbib Abdelfattah](https://github.com/lahbib). and the developers community can suggests improvements in the future.
+VBAToolkit is an open-source framework aiming to ease the development of quality VBA code.  
+It is designed to be used as a tool on the developer's machine to create and manage a VBA project (only Excel at the moment).  
+  
+Its features include :  
+  
+**Management of configurations**  
+Currently, its main feature is to ease the management of different configurations of a VBA project. Mainly a configuration for delivery to the end user, and a configuration for development purpose. The second one contains test modules not included in the first one.
 
-This framework is designed to automate repetitive activities done by vba-excel developers , facilitate the integration of VbaUnit(the tools used to perform unit tests) and to interact with  GitHub (make commit , initilize a new repesitory).
+**Allowing versioning**  
+VBA modules are stored separately in text files, consistent versioning is made possible. 
+Though, VBATookit does not integrate any versioning system ; using a third party software such as Git in the project directory is the way.
 
+**Facilitating Test Driven Development**  
+VBAToolkit integrates the open-source unit-testing VBAUnit framework to encourage and facilitate Test Driven Development, an healthy development method.
+
+**Convenient interface**  
+A toolbar in Excel and several automatic functions provides easy access to these features.
+
+**Credits**
+VBAToolKit is developed by [Skwal-Soft](http://skwalsoft.com) and [JPI-Conseil](http://www.jpi-conseil.fr)
+
+**License**
+This work is licensed under the [Apache License, version V2.0](http://www.apache.org/licenses/LICENSE-2.0)
+
+**Further reading**
 [1. how to install and use vbatoolkit ?](https://github.com/jpimbert/VBAToolKit/wiki/VbaToolKit-SetUp)
-
-----------
-
-- 3 niveaux : VBAToolKit (VTK), Projet géré sous VTK, Utilisateur du projet créé avec VTK
-
-- Import/Export des modules VBA sous forme de fichiers textes pour gestion avec Git
-- Faciliter le TDD
-- Gérer au moins 2 configurations (Développement et Production)
-
