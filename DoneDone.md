@@ -6,6 +6,8 @@ Code et tests revus
 
 I/F IHM préparée
 
-Wiki mis à jour
+Wiki mis à jour (Conception, Trucs, Backlog, DoneDone) 
 
-Procédure d'installation mise à jour
+Procédure d'installation mise à jour (dans Wiki)
+
+Manuel d'utilisation mis à jour (dans Wiki)
