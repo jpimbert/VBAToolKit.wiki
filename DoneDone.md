@@ -14,4 +14,4 @@ Procédure d'installation mise à jour (dans Wiki)
 
 Manuel d'utilisation mis à jour (dans Wiki)
 
-Version Delivery Mise à Jour et Testée
+Version Delivery Mise à Jour et Testée, vérifier que le nouvel AddIn ne perturbe pas les tests de la version DEV
