@@ -14,7 +14,7 @@ End Sub
 
 Public Sub called()
     On Error GoTo calledErr
-    err.Raise 3600,"'Sub called'", "dummy error"
+    err.Raise 3600,"Sub 'called'", "dummy error"
 calledcalledErr:
     err.Raise err.Number, err.Source, err.Description
     Exit Sub
@@ -47,7 +47,7 @@ End Sub
 
 Public Sub calledcalled
     On Error GoTo calledcalledErr
-    err.Raise 3600,"'Sub calledcalled'", "dummy error"
+    err.Raise 3600,"Sub 'calledcalled'", "dummy error"
 calledcalledErr:
     err.Raise err.Number, err.Source, err.Description
     Exit Sub
@@ -71,7 +71,7 @@ Public Sub called()
     On Error GoTo calledErr
     calledcalled
 calledErr:
-    err.Raise 6666, "'Sub called'", "Something went wrong."
+    err.Raise 6666, "Sub 'called'", "Something went wrong."
     Exit Sub
 End Sub
 
