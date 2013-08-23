@@ -1,14 +1,39 @@
-## Software to install
-1. Git (mandatory)
-2. VBAToolkit
+#### Software to install
+To install VBAToolKit you'll need:
+
+1. VBAToolkit (mandatory)
+2. Git (recommended)
 3. MZTools 3.0 (optionnal)
 
-## GIT
-VBA Toolkit uses git for versioning : if you don't already have it on your computer, you have to install it.  
-You can download the executable Setup file from 
-http://git-scm.com/download/win
+Other third part tools may interest you. See [Third Part Tools](https://github.com/jpimbert/VBAToolKit/wiki/Third-part-toolbox)
 
-## VBA Toolkit itself
+***
+
+### Git
+VBA Toolkit promotes the use of *Git* for versioning.  
+Its use is not mandatory to work with VBAToolKit, but it is recommended. If Git is setup on your computer, VBAToolkit will initialize a git repository when you create a new project. If Git is not setup, VBAToolkit will just create the project without initializing the Git repository.
+You can download the executable Setup file from http://git-scm.com/download/win
+
+When setting up Git, choose one of the option `Run Git from the Windows Command Prompt` or `Run Git and included Unix tools from the Windows Command Prompt` if you want VBAToolKit to nicely interact with Git. The safer option is to choose `Run Git from the Windows Command Prompt`. You could also install [Cygwin](http://www.cygwin.com) on your PC to get full capabilities of Unix tools from the Windows Command Prompt.
+
+![Configuring Git Path](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/Git-Setup-1.png)
+
+VBA language and VBA projects are not cross platform. Choose the Checkout as-is, Commit as-is option.
+
+![Configuring Git Line ending conversion](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/Git-Setup-2.png)
+
+***
+
+### MZTools 3.0
+*MZTools 3.0 for VBA* is a free Add-In for the VBA IDE that provides useful features for writing VBA code.
+Its use is not mandatory to work with VBAToolKit, it is just an option you could consider.
+You can download the executable Setup file from http://www.mztools.com/v3/download.aspx
+
+![MZTools Toolbar](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/TooBar-MZ-Tool.png)
+
+***
+
+### VBA Toolkit
 1. Locate the Excel add-in file "VBAToolKit.xlam" in your VBAToolkit Folder, or download it from [here](https://github.com/jpimbert/VBAToolKit/blob/regroupwork/Delivery/vbatoolkit22.xlam).
 2. Copy/paste it in the relevant folder :  
   
@@ -28,13 +53,3 @@ Excel Home Button -> Excel Preferences -> Add-ins
 ![Activate VBA Toolkit](http://i.imgur.com/wq1dUjc.png)  
 6. If all went well, you should see the VBAToolkit toolbar in the Add-In tab of Excel.
 ![VBAToolkit Toolbar](http://i.imgur.com/VlVCGfw.png)  
-
-## MZTools 3.0
-MZTools 3.0 for VBA is a free add-in for the VBA IDE that provides useful features for writing VBA code.
-Its use is not mandatory to work with VBAToolKit, but it is recommended.
-You can download the executable Setup file from
-http://www.mztools.com/v3/download.aspx
-
-Screenshots of the toolbar and menu added by MZTools 3.0 in the VBA IDE :
-![MZTools Toolbar](http://i.imgur.com/yEl2qcN.png)
-![MZTools Menu](http://i.imgur.com/4TNVaOv.png)
