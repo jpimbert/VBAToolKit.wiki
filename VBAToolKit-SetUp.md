@@ -18,7 +18,7 @@ When setting up Git, choose one of the option `Run Git from the Windows Command 
 
 ![Configuring Git Path](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/Git-Setup-1.png)
 
-VBA language and VBA projects are not cross platform. Choose the Checkout as-is, Commit as-is option.
+VBA language and VBA projects are not cross platform. Choose the `Checkout as-is, Commit as-is` option.
 
 ![Configuring Git Line ending conversion](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/Git-Setup-2.png)
 
