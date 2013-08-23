@@ -34,7 +34,10 @@ You can download the executable Setup file from http://www.mztools.com/v3/downlo
 ***
 
 ### VBA Toolkit
-1. Locate the Excel add-in file "VBAToolKit.xlam" in your VBAToolkit Folder, or download it from [here](https://github.com/jpimbert/VBAToolKit/blob/regroupwork/Delivery/vbatoolkit22.xlam).
+1. Download the [last stable version of VBAToolKit](https://github.com/jpimbert/VBAToolKit/raw/master/Delivery/VBAToolKit.xlam).
+
+![Xlam icon](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/Xlam.png)
+
 2. Copy/paste it in the relevant folder :  
   
 • If you want VBAToolkit to be available to your user account, copy/paste this file into the add-ins subfolder of your %APPDATA% folder. Default path with Office 2007 and WinXP : _C:/Documents and Settings/xxx/Application Data/Microsoft/AddIns_
