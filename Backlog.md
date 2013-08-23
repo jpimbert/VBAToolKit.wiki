@@ -22,6 +22,8 @@ Créer les fichiers logs de Git dans un dossier Logs
 Créer un fichier .gitignore à la racine du projet qui contient Tests/ et GitLogs/ et ~*
 #### Supprimer la constante pathTest (fait)
 
+#### Mettre un copyright Apache dans la description du projet Delivery
+
 ### Problèmes d'architecture (en cours, manque doc)
 #### Gestion des configurations (Test, Production) - fait
 #### Livraison/Installation de VBAToolKit - fait à documenter dans le WiKi + Manuel d'utilisation
@@ -51,6 +53,13 @@ Fait en partie, pour la version Delivery de VBAToolKit. À terminer car ne recr�
 ### (technique) Représenter vtkConfiguration sous forme de XML
 * il faudrait compléter la configuration pour pouvoir se passer de gérer les Excels sous Git (Title, Comment, ReferencesGUID, ...)
 * Ce serait une version 2.0 de vtkConfiguration, il faudra tester la compatibilité ascendante (garder des templates de tests dans les deux versions) - inutile en fait mais permettra de mettre au point le procédé de compatibilité ascendante
+* Cette configuration pourrait contenir aussi un nom de template de fichier (sans macros, ni formulaires) à partir desquels regénérer les versions DEV et Delivery, pour les projets qui ont besoin de feuilles Excel particulières
+
+### Convertir un projet en VBAToolkit
+L'objectif est d'aider à convertir un projet, ou un simple fichier Excel, en un projet VBAToolKit. Cette fonctionnalité pourra être décomposée :
+* convertir un fichier Excel simple
+* récupérer dans le projet des fichiers d'accompagnement (Delivery ou Template)
+* récupérer un projet composé de plusieurs fichiers Excel. Ce qui produira vraisemblablement un fichier DEV et plusieurs fichiers Delivery (plusieurs configurations VBAToolkit). Il faudra prévoir un outil qui permette de détecter les composants communs à plusieurs configurations, et d'indiquer les différences entre les différentes implémentations d'un composant commun (déjà de savoir s'il y a des différences). 
 
 ### Ajouter un Module
 Type (Module, classe, formulaire), Nom
@@ -78,3 +87,5 @@ Les mêmes références que dans le fichier de projet
 
 ### Ajouter des fonctions utilitaires, par exemple pour les tests
 Dans une Lib vtkLib et/ou vtkTestLib qui serait intégrée au projet à sa création.
+
+### Intégrer la possibilité de faire des projets Word, Access ou PowerPoint
