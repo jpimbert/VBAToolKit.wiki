@@ -62,3 +62,7 @@ It runs all the tests that have been written in the module.
 * When an error occurs in one unit test that was not ready for it, it will break the whole testing sequence. This is both unpleasant and time consuming. You may want to systematically use error handlers with `mAssert.Should Not,"Message to print"` statements in your test `Sub`s.
 
 * If it happens anyhow, some weird error messages may pop-up the next time you do your `prep run`. This is usually caused by the Test folder not being empty. Delete everything in it manually, and do `prep run` again.
+
+* It's impossible to **isolate VBAUnit in its own VBA Project**. Due to strict dependance relation between VBA projects, it's impossible to not include VBAUnit into the project under test. Tests classes needs to call VBAUnit, and ClassLister in VBAUnit calls Tests classes. As a **workaround**, it is certainly possible to create a TestProject including Tester classes and VBAUnit modules to separate the project under test and the test project 
+
+* When **testing Excel workbooks containing macros**, the test may be longer because VBA IDE displays the code panes of the opened Excel workbook. Solution: close all code panes from the Excel templates used for test.
