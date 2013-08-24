@@ -33,26 +33,15 @@ You can download the executable Setup file from http://www.mztools.com/v3/downlo
 
 ***
 
-### VBA Toolkit
-1. Download the [last stable version of VBAToolKit](https://github.com/jpimbert/VBAToolKit/raw/master/Delivery/VBAToolKit.xlam).
+### VBA Toolkit (for Office 2007)
+1. Download the [last stable version of VBAToolKit](https://github.com/jpimbert/VBAToolKit/raw/master/Delivery/VBAToolKit.xlam). ![Xlam icon](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/Xlam.png)
 
-![Xlam icon](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/Xlam.png)
+2. Move _VBAToolKit.xlam_ in the relevant Microsoft Add-Ins folder. For Office2007 and WinXP: _C:/Documents and Settings/xxx/Application Data/Microsoft/AddIns_ if you want VBAToolkit to be available for your user account or _C:\Program Files\Microsoft Office\Office 12\Library_ for Office2007 and WinXP if you want VBAToolkit to be available to every user on the system (you'll need to have admin rights) 
 
-2. Copy/paste it in the relevant folder :  
-  
-• If you want VBAToolkit to be available to your user account, copy/paste this file into the add-ins subfolder of your %APPDATA% folder. Default path with Office 2007 and WinXP : _C:/Documents and Settings/xxx/Application Data/Microsoft/AddIns_
-  
-![User AddIns folder](http://i.imgur.com/RtefpZa.png)  
+3. Open Excel and click on the Office Button at the top left of the Excel Windows, Then Click on **Excel Options** on the popup window to Open the Excel Options Window
 
-• If you want VBAToolkit to be available to every user on the machine, and if you have admin rights, you can copy/paste this file in the "Library" folder of your Microsoft Office installation.  
-Default path with Office 2007 and WinXP: _C:\Program Files\Microsoft Office\Office 12\Library_
-  
-![MS Office Library Folder](http://i.imgur.com/W9ymBW0.png)  
-3. Verify in your Excel preferences that the add-in is visible.
-Excel Home Button -> Excel Preferences -> Add-ins  
-4. Select "manage Excel add-ins" and press the "Go" button.
-![Excel Add-ins](http://i.imgur.com/RPoCyTg.png)  
-5. Activate VBAToolkit.
-![Activate VBA Toolkit](http://i.imgur.com/wq1dUjc.png)  
-6. If all went well, you should see the VBAToolkit toolbar in the Add-In tab of Excel.
-![VBAToolkit Toolbar](http://i.imgur.com/VlVCGfw.png)  
+4. Select Add-Ins then select **Manage Excel Add-Ins** and press **Go** ![Excel Add-Ins](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/ExcelAddIns.png)
+
+5. In the Add-In window you just opened, check the box near _VBAToolKit_ to install it and use it with Excel ![Install VBAToolKit](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/InstallAddIn.png)
+
+6. Now you can see the VBAToolKit Toolbar in Visual Basic Editor ![VBAToolKit Toolbar](https://raw.github.com/jpimbert/VBAToolKit/master/Documentation/Images/VBAToolKitToolBar.png) 
