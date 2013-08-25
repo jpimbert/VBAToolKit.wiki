@@ -24,8 +24,8 @@ A toolbar in Excel and several automatic functions provide easy access to these 
 **Further reading**
 
 1. understand VBAToolKit
-1. [how to install VBAToolKit?](https://github.com/jpimbert/VBAToolKit/wiki/VbaToolKit-SetUp)
-1. how to use VBAToolKit?
+1. [how to install VBAToolKit?](VbaToolKit-SetUp)
+1. [how to use VBAToolKit?](Using-VBAToolKit)
 1. how to modify or contribute to VBAToolKit?
 
 ---------
