@@ -33,7 +33,7 @@ A project can manage several **configurations**. A configuration is mainly an Ex
 
 1. [how to install VBAToolKit?](wiki/vbatoolkit-setup)
 1. [how to use VBAToolKit?](wiki/using-vbatoolkit)
-1. how to modify or contribute to VBAToolKit?
+1. [how to contribute to VBAToolKit?](wiki/contribute-to-vbatoolkit)
 
 ---------
 
