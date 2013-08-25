@@ -47,8 +47,12 @@ Demander pour les modules du projet qui ne serait pas déclarés dans vtkConfigu
 - Documenter ce comportement dans la partie utilisateur du Wiki (qu'est ce que ça fait)
 - Documenter ce comportement dans la partie technique du Wiki (comment ça marche)
 
+### Proposer des fonctions utilitaires pour les projets
+VBAToolKit.testPath, VBAToolKit.getTestFileFromTemplate, VBAToolKit.getTestFolderFromTemplate, VBAToolKit.resetTestFolder
+
 ### Importer les modules d'une configuration
-Fait en partie, pour la version Delivery de VBAToolKit. À terminer car ne recrée correctement que la version Delivery, et à tester complètement.
+Fait en partie, pour la version Delivery de VBAToolKit. À terminer car ne recrée correctement que la version Delivery, et à tester complètement.  
+Utiliser des fichiers Excel template s'ils sont disponibles (ou bien configuration) -> dans Template reproduire l'arborescence Project - Delivery - Test
 
 ### (technique) Représenter vtkConfiguration sous forme de XML
 * il faudrait compléter la configuration pour pouvoir se passer de gérer les Excels sous Git (Title, Comment, ReferencesGUID, ...)
