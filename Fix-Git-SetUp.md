@@ -1,21 +1,23 @@
-To install vbatoolkit, user have only to open vbatoolkit workbooks , then a new toolbar will be added to vba and to the excel interface .
+As VBAToolKit executes some Git commands to initialize a local git repository, the Git executable file has to be accessible via the system's PATH.
 
-Vbatoolkit use VBA resources and execute some Github commands to initilize a local git repository ,that's why  **the environment variable** must be defined .
-
-if user select first option like in the exemple below , **he must add manually the envirenment variable** ;
-
-when user install git on his computer , install wizard ask user if he wanna to add envirenement variable :
+During the installation process of the standard Windows Git package, the Install wizard asks the user if he wants to add Git to the system's PATH :
 ![install](http://z-e-r-o.in/wp-content/uploads/2013/03/tortoisegit02.png)
 
-**add manually the envirenment variable**
+* The first option does not add Git to the system's PATH  
+* The second option does.
+* The third does too, but it is not necessary for VBAToolKit to function properly with Git.
+
+If a user selects the first option, he will have to add Git to the PATH manually.
+
+**Add Git to the PATH manually**
 
 1. Right-click on My Computer, and then click Properties.
-2. Click the "Advanced" or "Advanced system parameter"  *depending on the version of Windows
-3. Click Environment Variables.
-4. search variables nammed Path in systeme variables .
-5. Click on modify button.
-6. now we will define path of variable , for exemple git was installed in " C:\Program Files\Git" , then i wil write ";C:\Program Files\Git\cmd" folowing path list.
+2. Click the "Advanced" or "Advanced System Parameter"  *depending on the version of Windows
+3. Click "Environment Variables".
+4. In "System Variables", look for the environment variable named "Path" .
+5. Click on the "modify" button.
+6. Now we will add the "Git\cmd" folder to the PATH, according to the Git installation folder. For example, if Git was installed in " C:\Program Files\Git" , then you should add ";C:\Program Files\Git\cmd" at the end of the Path.
 
 ![gitpath](http://s17.postimg.org/4kbszfacf/gitpath.jpg)
-7. click ok to save changes and to close windows.  
-8. now open prompt and write "git" to check if envirenement variable was added successfully.
+7. Click on "ok" to save the changes and to close the windows.  
+8. Now open "cmd.exe", type "git" and press return. Git's help should be displayed.
