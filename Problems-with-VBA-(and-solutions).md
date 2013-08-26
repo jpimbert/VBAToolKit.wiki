@@ -52,11 +52,11 @@
 
 ### Error 91 when running automatic tests
 
-** Problem ** A message "Error 91" could appear during automatic tests, especially when running automatic tests on only one Tester module using `run("TesterClassName")`
+**Problem** : A message "Error 91" could appear during automatic tests, especially when running automatic tests on only one Tester module using `run("TesterClassName")`
 
-** Solution 1 ** This is due to the `String` used as parameter to `run` not corresponding to any Tester module. Double-check the name of the module and the `String` parameter of `run` for any typos. If there is any, fix them, then do `prep` and `run` again.
+**Solution 1** : This is due to the `String` used as parameter to `run` not corresponding to any Tester module. Double-check the name of the module and the `String` parameter of `run` for any typos. If there is any, fix them, then do `prep` and `run` again.
 
-** Solution 2 ** You double-checked and there is no typo. This looks like a bug you will have to work around.
+**Solution 2** : You double-checked and there is no typo. This looks like a bug you will have to work around.
 1. Slightly modify the name of the Tester module
 2. Do `prep`.
 3. Do `run("slightyModifiedTesterClassName")`
