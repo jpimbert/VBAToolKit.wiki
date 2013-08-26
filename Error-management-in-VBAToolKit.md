@@ -1,5 +1,7 @@
 While coding VBAToolKit, we thought it could be nice if errors could work their way up the stack, instead of popping a MsgBox with a low-level error message that users won't understand.
 
+# The mechanism
+
 To implement this, we considered the fact that in a called function, an error raised in the error handler is actually passed to the caller function.
 
 For example, the following code :
@@ -88,3 +90,24 @@ will display to the user `"Error 6666 in 'Sub called' : Something went wrong."`.
 
   
 Please note that this mechanism has not yet been implemented in the entire project.
+
+
+## Consequences of this mechanism
+
+For the filtering of errors to be effective, the developer must respect certain guidelines :  
+
+* Errors raised by a function must be at the same "level" than this function. As a consequence, errors must be reinterpreted as they work their way up the stack. For example, an error during the creation of a folder in a low-level function would appear as an initialization error to the "user-level" function.
+
+* A function must only raise a limited range of errors. When an error occurs but has not been foreseen, the function should raise a `VTK_UNEXPECTED_ERROR` but keep the `err.Description` so as to allow potential understanding and debugging.
+
+* The "user-level" functions, the ones connected to the forms and listed in the module `vtkMainFunctions`, are the only ones that should pop a `MsgBox`. Lower-level functions are not supposed to communicate with the user.
+
+* Controllers in the forms should, as much as possible, filter the parameters sent to the main functions. For example, `CreateProjectForm` displays colors to signal illicit parameters and only activates the "Create" button when the parameters are right.
+ 
+# Where errors are declared
+
+The errors are declared in `vtkConstants.bas`.  
+
+Each one is declared with the statement :  
+
+`Public Const VTK_XXXXXX = 1234`
