@@ -1,6 +1,6 @@
 As VBAToolKit executes some Git commands to initialize a local git repository, the Git executable file has to be accessible via the system's PATH.
 
-During the installation process of the standard Windows Git package, the Install wizard asks the user if he wants to add Git to the system's PATH :
+During the installation process of the standard Windows Git package, the Install wizard asks the user if he wants to add Git to the system's PATH :  
 ![install](http://z-e-r-o.in/wp-content/uploads/2013/03/tortoisegit02.png)
 
 * The first option does not add Git to the system's PATH  
