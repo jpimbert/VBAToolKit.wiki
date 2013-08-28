@@ -13,3 +13,7 @@
 [Liste des FaceID des images de bouton utilisables en Excel 2003](http://fring.developpez.com/vba/excel/faceid/)
 
 [Comment prendre en compte les événements de barre d'outils spécifiques dans l'éditeur VBA](http://www.cpearson.com/excel/VbeMenus.aspx)
+
+[VBADiff](http://www.vbadiff.com): A concurrent for VBAToolKit, but not free
+
+[VBA Project Analyzer](http://www.aivosto.com/project/project.html): A very interesting software for analyze and document VBA Projects. Pro version $500 + VBA PlugIn $150
