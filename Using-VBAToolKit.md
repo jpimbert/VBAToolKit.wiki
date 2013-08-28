@@ -78,9 +78,9 @@ In [Test Driven Development](http://en.wikipedia.org/wiki/Test-driven_developmen
 The project subfolder *Tests* is dedicated to receive files needed for or created during tests. A good practice is to prepare the Tests subfolder in the SetUp method of each tester class, and clear this subfolder in the Teardown method.
 The developer may use the following **convenient functions** included in VBAToolkit:  
 * `VBAToolKit.vtkTestPath` which gives the testPath of the current active project **TO BE CONFIRMED, and tested**
+* `VBAToolKit.getTestFileFromTemplate` which copies a file from the *Templates* folder to the *Tests* folder, and optionally open the file as an Excel Workbook
 
 **To be implemented later**:  
-* `VBAToolKit.getTestFileFromTemplate` which copies a file from the *Templates* folder to the *Tests* folder
 * `VBAToolKit.getTestFolderFromTemplate` which copies a folder including its content from the *Templates* folder to the *Tests* folder
 * `VBAToolKit.clearTestFolder` which clear the *Tests* folder, included in the teardown method of the *TesterTemplate.cls* VBAUnit class module
 
