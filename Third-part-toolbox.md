@@ -28,3 +28,5 @@ Il est préférable de configurer la gestion des erreurs sous VBA Outils->Option
 Installé avec tous les outils Unix, permet d'avoir un Git-Bash pour taper les commandes Unix et un Git-Gui pour accéder aux fonctions Git avec un GUI. La méthode préférentielle pour cloner un GitHub sur PC/Windows est le protocole HTTPS. 
 
 [VBADiff](http://www.vbadiff.com/Default.aspx) : a concurrent for VBAToolKit, but not free.
+
+[VBA Project Analyzer](http://www.aivosto.com/project/project.html): A very interesting software for analyze and document VBA Projects. Pro version $500 + VBA PlugIn $150
