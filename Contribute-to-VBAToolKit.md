@@ -13,6 +13,8 @@ The main steps and indications are:
 1. Modify the source code and test it. Follow the rules and see the helps below.
 1. Push your modifications on your fork on GitHub, then send a Pull request to the main VBAToolKit repository
 
+The [VBAToolKit Design](vbatoolkit-design) page may help you to understand How VBAToolKit is working and developed.
+
 ### Rules and Conventions
 * [Error Management](error-management-in-vbatoolkit)
 
