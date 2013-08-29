@@ -19,6 +19,23 @@ It is recommended to frequently synchronize your work with the *master* branch o
 * don't wait to synchronize. Frequent synchronization is less work to do.
 
 ***
+### *Rebase* an alternative to *Merge*
+In order to keep the commit network as simpler as possible, it is recommended to:  
+* Use *Merge* when pushing a completed work from a branch to the *master* branch. The commit chains of both branches are kept un changed, a new commit is added for the merge.
+* Use *Rebase* when pulling the *master* branch to a branch for a work in progress. The commit chain of the *master* branch is unchanged, and the commit chain of the working branch is completely rewritten to start at the head of the *master* branch
+
+To do a *rebase* type:
+
+    git checkout master
+    git pull                      ' get the last commit from remote repository
+    git checkout myWork
+    git rebase master
+
+The rebase process can take a while. Since each commit is rebuilt, some conflicts may appear. You have to resolve them reindex the files modified and type `git rebase --continue` to continue the rebase process. You can abort the whole process with `git rebase --abort` or skip a specific commit with `git rebase --skip`.
+
+**Caution** Avoid to rebase when binary files are involved in the commits to rebase.
+
+***
 ### Keep local modification when switching between branches
 If you are working on a branch, and you want to commit your local modifications to another branch, you can switch to this new branch and simultaneously merge your local modifications in it with `git checkout --merge <new-branch>`. This way your modifications will be applied to the branch \<new-branch\>.
 
