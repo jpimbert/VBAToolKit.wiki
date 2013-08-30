@@ -37,7 +37,7 @@ The rebase process can take a while. Since each commit is rebuilt, some conflict
 
 ***
 ### Keep local modification when switching between branches
-If you are working on a branch, and you want to commit your local modifications to another branch, you can switch to this new branch and simultaneously merge your local modifications in it with `git checkout --merge <new-branch>`. This way your modifications will be applied to the branch \<new-branch\>.
+If you are working on a branch, and you want to commit your local modifications to another branch, you can switch to this new branch and simultaneously merge your local modifications in it with `git checkout --merge -b <new-branch>`. This way your modifications will be applied to the branch \<new-branch\> (-b option is mandatory to create a new branch).
 
 Another problem is to temporarily checkout to another existing branch but keep somewhere your current modifications that are not ready to be committed in your current branch. You can use the *stash* on your \<current-branch\>.
 
