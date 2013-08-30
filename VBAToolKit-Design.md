@@ -48,19 +48,19 @@ Use of vtkProjects and vtkConfigurations
 Code samples to list all modules and all configurations of a project
 
     Dim module as vtkModule
-    For each module in vtkConfigurationManagements("projectName").modules
+    For each module in vtkConfigurationManagers("projectName").modules
         Debug.Print module.name
     Next
 
     Dim configuration as vtkConfiguration
-    For each configuration in vtkConfigurationManagements("projectName").configurations
+    For each configuration in vtkConfigurationManagers("projectName").configurations
         Debug.Print configuration.name, configuration.path
     next
 
 If the module loop is limited to modules defined for a configuration, the modules are attached to the configuration and it is possible to use supplementary properties (configuration, path, VBAModule)
 
     Dim module as vtkModule
-    For each module in vtkConfigurationManagements("projectName").configurations("confName").modules
+    For each module in vtkConfigurationManagers("projectName").configurations("confName").modules
         Debug.Print module.name, module.path, module.VBAModule.name
     next
 
