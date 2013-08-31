@@ -12,6 +12,9 @@ While he's working, the [code modules are exported](using-vbatoolkit#export-modu
 When the work is completed, the developer can commit its to the version control system (Git). He can [regenerate an Excel workbook of a configuration](using-vbatoolkit#generate-a-configuration) to prepare the release and the delivery.  
 One may sometimes have to [reactivate the VBAToolKit toolbar](using-vbatoolkit#reactivate-the-vbatoolkit-toolbar) included in the VBA IDE.
 
+**Important**  
+All VBAToolKit functions work on the **Active workbook project**.
+
 ### Create a Project
 Click on the *Create Project* icon of the VBAToolKit toolbar ![Create Project Icon](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/CreateProjectIcon.png)  
 The *Create New Project* window is displayed. You have to type in the Project Name and the folder path where the project folder structure will be created. A new folder with the same name as the project will be created in the given folder path.  
