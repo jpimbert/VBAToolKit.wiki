@@ -1,3 +1,9 @@
+### Link Commits and Issues
+When there is `#<IssueNb>` (with blank before and after and without \< and \>, for example `#5`) in the Title of a Commit, a comment with the same message as the commit is automatically added by GitHub and attached to the issue with the same number.
+
+### Mergetool
+Be careful with mergetool utilities. Some of same may change the end of line characters (Unix convention vs Windows convention) and the source file produced could be corrupted from a Windows perspective.
+
 ### Orphan branch
 In the VBAToolkit repository, the _publication_ branch is an orphan one. This means that there is no parent relationship between _publication_ and other branches, including _master_. So the _publication_ branch may stay simple. _publication_ and _master_ are both tagged with publication version numbers. The _publication_ branch contains the VBAToolKit.xlam in the Delivery folder, and Documentation in the dedicated folder. Images for the Wiki are in the Images subfolder of Documentation folder.
 
