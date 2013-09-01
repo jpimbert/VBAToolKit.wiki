@@ -1,4 +1,3 @@
-
 The spine of a VBAToolKit project is the _DEV Excel workbook and its  `vtkConfigurations` sheet.
 
 ## The `vtkConfigurations` sheet
@@ -45,5 +44,5 @@ It is impossible for the VBA IDE to have 2 modules with the same name at the sam
 
 For this reason, different versions of the same module cannot cohabitate in the same Workbook if they have the same module name.
 
-This kind of problem can be avoided if gives different names to different versions of a module.
+This kind of problem can be avoided if one gives different names to different versions of a module.
 For example, instead of having `Source/ConfProd/Client1/DatabaseInteractions.bas` and `Source/ConfProd/Client2/DatabaseInteractions.bas`, one could have `Source/ConfProd/DatabaseInteractionsClient1.bas` and `Source/ConfProd/DatabaseInteractionsClient2.bas`
