@@ -1,33 +1,3 @@
-### Créer un projet (en cours, manque Git et Doc)
-#### Créer les dossiers (fait)
-#### Créer les fichiers Excel (fait)
-Nommer le projet dans le fichier Excel
-
-Activer la référence à l'extension VBA
-#### Importer VBAUnit (fait - manque sauvegarde du fichier à la fin)
-Initialiser un tableau Excel avec la liste des modules VBAUnit (fait)
-
-Exporter les modules VBAUnit du projet VBAToolKit vers le dossier Source/VbaUnit du projet en cours de création (fait)
-
-Importer la configuration de Test (incluant VBAUnit) dans le projet courant (fait)
-#### Créer le repository GIT (presque fait)
-On suppose que Git est initialisé lors de l'installation de VBAToolKit
-
-La création du repository est 'git init' puis 'git add' du fichier XLS créé et des modules VBAUnit
-
-Tester la création du repository Git
-
-Créer les fichiers logs de Git dans un dossier Logs
-
-Créer un fichier .gitignore à la racine du projet qui contient Tests/ et GitLogs/ et ~*
-#### Supprimer la constante pathTest (fait)
-
-#### Mettre un copyright Apache dans la description du projet Delivery
-
-### Problèmes d'architecture (en cours, manque doc)
-#### Gestion des configurations (Test, Production) - fait
-#### Livraison/Installation de VBAToolKit - fait à documenter dans le WiKi + Manuel d'utilisation
-
 ### Exporter les modules du projet modifiés à la volée lors d'une sauvegarde
 Piste : Utiliser la propriété Saved de VBComponent, et identifier les modules à exporter dans la méthode WorkBook_BeforeSave du fichier Excel contenant le projet.
 
@@ -49,6 +19,14 @@ Demander pour les modules du projet qui ne serait pas déclarés dans vtkConfigu
 
 ### Proposer des fonctions utilitaires pour les projets
 VBAToolKit.testPath, VBAToolKit.getTestFileFromTemplate, VBAToolKit.getTestFolderFromTemplate, VBAToolKit.resetTestFolder
+
+### Post-Traitements Export
+Des **noms de variables** sont écrits différemment par différentes versions d'Excel/VBIDE. Il faut normaliser les exports afin de ne pas polluer les commits par des modifications qui n'en sont pas.
+L'idée est de vérifier les noms juste après un export : le fichier exporté est lu, transformé, réécrit puis renommé. La liste des noms souvent en erreur sevra être stockée quelque part (en dur dans le code pour l'instant), s'agissant toujours d'erreurs de casse, il suffit de stocker les noms avec la casse correcte. La recherche sera donc insensible à la casse. Exemple de variables à traiter `Err`, `wb`.
+
+La [grammaire de VB](http://msdn.microsoft.com/fr-fr/library/aa711636(v=vs.71\).aspx) est disponible sur le site de Microsoft.
+
+Un autre post-traitement possible est l'insertion de la ligne de spécification d'un défaut, par exemple juste après un commentaire prédéfini `'VTK_DEFAULT_PROPERTY`
 
 ### Importer les modules d'une configuration
 Fait en partie, pour la version Delivery de VBAToolKit. À terminer car ne recrée correctement que la version Delivery, et à tester complètement.  
