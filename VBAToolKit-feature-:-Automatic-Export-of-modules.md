@@ -11,7 +11,7 @@ __When saving the DEV workbook, the modules of the DEV configuration will be exp
 
 * By default, only the modified modules will be exported.
 
-* Modules that do not have their source yet exported in the path specified in the `vtkConfigurations` worksheet will be exported.
+* Modules that do not have their source yet exported in the path specified in the `vtkConfigurations` worksheet will be exported, even if they are saved.
 
 ### How it happens
 
