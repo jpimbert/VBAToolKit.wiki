@@ -35,7 +35,18 @@ This page is designed to be the entry point to the wiki, sorted by topic rather 
 
 [Project Configurations In VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Project-Configurations-in-VBAToolKit)
 
-### Programming resources
+
+### Program VBAToolKit
+
+[Backlog](https://github.com/jpimbert/VBAToolKit/wiki/Backlog) Things done or still to do.
+
+[DoneDone](https://github.com/jpimbert/VBAToolKit/wiki/DoneDone) When is a functionality really finished ? 
+
+[Contribute to VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Contribute-to-VBAToolKit)
+
+[Error Management in VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Error-management-in-VBAToolKit)
+
+##### Programming resources
 
 [Ressources VBA](https://github.com/jpimbert/VBAToolKit/wiki/Ressources-VBA) (french)  
 
@@ -44,13 +55,3 @@ This page is designed to be the entry point to the wiki, sorted by topic rather 
 [Helpful Git Commands](https://github.com/jpimbert/VBAToolKit/wiki/Helpful-Git-Commands)
 
 [Code to get the GUID of extensions](https://github.com/jpimbert/VBAToolKit/wiki/Code-to-get-the-GUI-%E2%80%94%C2%A0Globally-Unique-Identifier-%E2%80%94-of-extensions)
-
-### Program VBAToolKit
-
-Things done or still to do. [Backlog](https://github.com/jpimbert/VBAToolKit/wiki/Backlog)
-
-When is a functionality really finished ? [DoneDone](https://github.com/jpimbert/VBAToolKit/wiki/DoneDone)
-
-[Contribute to VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Contribute-to-VBAToolKit)
-
-[Error Management in VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Error-management-in-VBAToolKit)
