@@ -6,16 +6,16 @@ Pas de Git Commit.
 Demander pour les modules du projet qui ne serait pas déclarés dans vtkConfiguration ? Si oui il faut les déclarer à la volée, ou bien une fonction séparée pour les ajouter avant, et dans l'export il n'y a qu'un avertissement.
 
 **Tâches à réaliser**
-- décider comment traiter les modules présents mais non listés dans la configuration
-- faire une fonction pour exporter une configuration (utiliser ExportModulesFromAnotherProject) avec un paramètre optionnel onlyModified (vrai par défaut ?), ou bien ajouter ce paramètre à la fonction existante. Bien tester le comportement (pas de module modifié, un ou plusieurs modules modifiés). Il faudra sans doute créer un nouveau template Excel, ou modifier celui existant mais dans ce cas il faudra modifier des tests existant car la feuille vtkConfiguration ne correspondant pas au contenu réel du fichier
-- Faire un test qui importe un nouveau module (est-il considéré comme sauvegardé ?)
-- Ajouter un handler d'événement BeforeSave dans la version de **test** de ThisWorkBook, celle de VBAToolKit_DEV. Ce handler doit appeler la fonction précédente.
-- Ajouter des tests de fonctionnement du handler en provoquant une sauvegarde du fichier Excel de Test
-- Lors de la création d'un projet, insérer un handler dans le ThisWorkBook du nouveau projet (le plus simple est d'ajouter les lignes de code "à la main"). Ce handler devra appeler la fonction d'export en précisant le nom du projet VBAToolKit
-- Regénérer l'AddIn et vérifier que les tests de VBAToolKit_DEV continuent à fonctionner
-- Tester l'AddIn à partir d'un Excel propre ; vérifier qu'un nouveau module et un module modifiés sont automatiquement exportésà la sauvegarde du fichier Excel (test manuel)
-- Documenter ce comportement dans la partie utilisateur du Wiki (qu'est ce que ça fait)
-- Documenter ce comportement dans la partie technique du Wiki (comment ça marche)
+- décider comment traiter les modules présents mais non listés dans la configuration. **Fait : on ne les exporte pas et on ne demande pas.**
+- faire une fonction pour exporter une configuration (utiliser ExportModulesFromAnotherProject) avec un paramètre optionnel onlyModified (vrai par défaut ?), ou bien ajouter ce paramètre à la fonction existante. Bien tester le comportement (pas de module modifié, un ou plusieurs modules modifiés). Il faudra sans doute créer un nouveau template Excel, ou modifier celui existant mais dans ce cas il faudra modifier des tests existant car la feuille vtkConfiguration ne correspondant pas au contenu réel du fichier **Fait**
+- Faire un test qui importe un nouveau module (est-il considéré comme sauvegardé ?) **Fait**
+- Ajouter un handler d'événement BeforeSave dans la version de **test** de ThisWorkBook, celle de VBAToolKit_DEV. Ce handler doit appeler la fonction précédente. **Fait**
+- Ajouter des tests de fonctionnement du handler en provoquant une sauvegarde du fichier Excel de Test **Fait**
+- Lors de la création d'un projet, insérer un handler dans le ThisWorkBook du nouveau projet (le plus simple est d'ajouter les lignes de code "à la main"). Ce handler devra appeler la fonction d'export en précisant le nom du projet VBAToolKit **Fait**
+- Regénérer l'AddIn et vérifier que les tests de VBAToolKit_DEV continuent à fonctionner **Fait**
+- Tester l'AddIn à partir d'un Excel propre ; vérifier qu'un nouveau module et un module modifiés sont automatiquement exportésà la sauvegarde du fichier Excel (test manuel) **Fait**
+- Documenter ce comportement dans la partie utilisateur du Wiki (qu'est ce que ça fait) **Fait**
+- Documenter ce comportement dans la partie technique du Wiki (comment ça marche) **Fait**
 
 ### Proposer des fonctions utilitaires pour les projets
 VBAToolKit.testPath, VBAToolKit.getTestFileFromTemplate, VBAToolKit.getTestFolderFromTemplate, VBAToolKit.resetTestFolder
