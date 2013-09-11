@@ -46,6 +46,8 @@ L'objectif est d'aider à convertir un projet, ou un simple fichier Excel, en un
 * récupérer dans le projet des fichiers d'accompagnement (Delivery ou Template)
 * récupérer un projet composé de plusieurs fichiers Excel. Ce qui produira vraisemblablement un fichier DEV et plusieurs fichiers Delivery (plusieurs configurations VBAToolkit). Il faudra prévoir un outil qui permette de détecter les composants communs à plusieurs configurations, et d'indiquer les différences entre les différentes implémentations d'un composant commun (déjà de savoir s'il y a des différences). 
 
+### Exporter une configuration
+
 ### Ajouter un Module
 Type (Module, classe, formulaire), Nom
 
