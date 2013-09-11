@@ -1,4 +1,4 @@
-This page is designed to be the entry point to the wiki, sorted by topic rather than alphabetical order.
+The pages of the wiki, sorted by topic rather than alphabetical order.
 
 ### About VBAToolKit
 
