@@ -21,7 +21,7 @@ The pages of the wiki, sorted by topic rather than alphabetical order.
 
 [Using VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Using-VBAToolKit)
 
-[Using VBAUnit](https://github.com/jpimbert/VBAToolKit/wiki/Using-VBAToolUnit)
+[Using VBAUnit](https://github.com/jpimbert/VBAToolKit/wiki/Using-VBAUnit)
 
 ##### Features
 
