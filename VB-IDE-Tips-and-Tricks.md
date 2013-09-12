@@ -1,6 +1,6 @@
 ### Block commenting and uncommenting
 
-It is not uncommon for VBA programmers in their early times to do the commenting and uncommenting manually by adding and removing `'` at the beginning of lines. This can be rather annoying when commenting the body of entire functions. 
+It is not uncommon for VBA programmers in their early times to do the commenting and uncommenting manually by adding and removing `'` at the beginning of lines. This can be rather annoying when there are a lot of lines.
 
 However, VBIDE has a block commenting and uncommenting feature. It is just hidden a little bit.
 
