@@ -57,9 +57,14 @@ It runs all the tests that have been written in the module.
 
 * When you're working on a class or module, you certainly don't need to re-run all the tests all the time. You can run a sole Tester class by specifying it as a parameter for the run command: `run("MyClassTester")`. Don't forget sometimes to run all the tests, particularly just before a commit!
 
-* It is also possible to compose a particular Test suite. Create a Sub in a standard Module to: 1. Create an instance of the TestSuite class `Dim mySuite as new TestSuite`. 2. Add test classes with `mySuite.AddTest("MyClassTester")` or specific methods with `mySuite.AddTest("MyClassTester","testMethodName")`. 3. Run this specific Test Suite with `mySuite.Manager.Run(mySuite)`.
+* It is also possible to compose a particular Test suite. Create a Sub in a standard Module to: 
+ 1. Create an instance of the TestSuite class `Dim mySuite as new TestSuite`. 
+ 2. Add test classes with `mySuite.AddTest("MyClassTester")` or specific methods with `mySuite.AddTest("MyClassTester","testMethodName")`. 
+ 3. Run this specific Test Suite with `mySuite.Manager.Run(mySuite)`.
 
-* When an error occurs in one unit test that was not ready for it, it will break the whole testing sequence. This is both unpleasant and time consuming. You may want to systematically use error handlers with `mAssert.Should Not,"Message to print"` statements in your test `Sub`s.
+* Sometimes, you might want to run only one Test sub in a Tester class, but you still need the Setup and Teardown. Instead of commenting manually all the subs you don't need, just copy paste all the code of the class in a new Tester class, remove all the subs you don't want, and run this new Tester class.
+
+* When an error occurs in one unit test that was not ready for it, it will break the whole testing sequence. This is both unpleasant and time consuming. You may want to systematically use error handlers with `mAssert.Should Not,"Unexepected error " & err.Number & " in " & err.Source : " & err.Description` statements in your test `Sub`s.
 
 * If it happens anyhow, some weird error messages may pop-up the next time you do your `prep run`. This is usually caused by the Test folder not being empty. Delete everything in it manually, and do `prep run` again.
 
