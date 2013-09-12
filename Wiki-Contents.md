@@ -52,6 +52,8 @@ The pages of the wiki, sorted by topic rather than alphabetical order.
 
 [Problems with VBA — and solutions](https://github.com/jpimbert/VBAToolKit/wiki/Problems-with-VBA-%E2%80%94-and-solutions )
 
+[VB IDE Tips and Tricks](https://github.com/jpimbert/VBAToolKit/wiki/VB-IDE-Tips-and-Tricks)
+
 [Helpful Git Commands](https://github.com/jpimbert/VBAToolKit/wiki/Helpful-Git-Commands)
 
 [Code to get the GUID of extensions](https://github.com/jpimbert/VBAToolKit/wiki/Code-to-get-the-GUI-%E2%80%94%C2%A0Globally-Unique-Identifier-%E2%80%94-of-extensions)
