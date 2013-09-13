@@ -63,13 +63,13 @@ Un autre post-traitement possible est l'insertion de la ligne de spécification 
 		* Si on fait dans ExportConfiguration, il faut vérifier que les deux fonctions sont bien interfacées (test : mettre une ligne avec une variable mal écrite dans un module, exporter la configuration, vérifier que ce module a bien été modifié)
 		* Si on fait dans une fonctions séparée (normalizeConfiguration), on test les fichiers des modules après la normalisation.
 
-        * Vérifier qu'un prep run général se passe sans encombre.
+    * Vérifier qu'un prep run général se passe sans encombre.
 
-        * Regénérer l'add-in.
+    * Regénérer l'add-in.
 
-        * Re vérifier que le prep run général se passe sans encombre.
+    * Re vérifier que le prep run général se passe sans encombre.
 
-        * Documenter la feature dans le wiki : ce qui se passe, comment ça se passe.
+    * Documenter la feature dans le wiki : ce qui se passe, comment ça se passe.
 
 
 ### (technique) Représenter vtkConfiguration sous forme de XML
