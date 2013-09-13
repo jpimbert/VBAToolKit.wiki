@@ -30,6 +30,40 @@ La [grammaire de VB](http://msdn.microsoft.com/fr-fr/library/aa711636(v=vs.71\).
 
 Un autre post-traitement possible est l'insertion de la ligne de spécification d'un défaut, par exemple juste après un commentaire prédéfini `'VTK_DEFAULT_PROPERTY`
 
+#### TO DO
+
+* Méthode sans analyseur syntaxique, algorithme simple mais lourd (NB : même les commentaires sont normalisés)
+
+    * Ecrire une fonction qui génère un array de String à partir d'un mot un d'un tableau de séparateurs. Ces String doivent représenter le token à filtrer. Typiquement, le mot entre une tabulation et un espace, le mot entre 2 espaces, le mot entre une tabulation et un point, un espace et un point, parenthèses, virgules, etc.
+         * idée : faire un tableau qui liste les séparateurs, générer toutes les combinaisons possibles séparateur mot séparateur à partir de ce tableau
+
+		*  Tests
+   			* avec un array de paramètres court, tester la valeur des valeurs de l'array de retour.
+    		* valeurs limites (array de séparateurs vide, string vide, etc)  
+ 
+
+	* Ecrire une fonction qui cherche chaque String de cet Array dans une autre String (de manière case-insensitive), et qui remplace chaque occurrence par la version en bonne casse.
+
+    	* Tests
+
+
+		 	* Appliquer la fonction sur des string courtes dont on peut expliciter l'état final attendu. Plusieurs cas :
+				* mots séparés par des espaces, des points, des retours à la ligne, des tabulations, des parenthèses, etc.)
+
+	* Ecrire la fonction précédente avec comme paramètre un fichier
+		* On se sert de la fonction vtkTextFileReader pour passer le fichier en String, et on traite la String comme on sait le faire.
+		* Tests
+			* Un seul test : faire un fichier avec les Strings de la fonction d'avant, et un autre avec les résultats qu'on attend. Comparer les 2 fichiers, où les Strings du contenu de ces 2 fichiers.
+
+
+	* Hardcoder les listes de variables et de séparateurs de VBAToolKit quelque part (probablement dans le module où on a écrit les fonctions)
+
+
+	* Décider si on intègre la fonction de normalisation directement dans "exportConfiguration" ou si on normalise tous les fichiers dans un second temps.
+		* Si on fait dans ExportConfiguration, il faut vérifier que les deux fonctions sont bien interfacées (test : mettre une ligne avec une variable mal écrite dans un module, exporter la configuration, vérifier que ce module a bien été modifié)
+		* Si on fait dans une fonctions séparée (normalizeConfiguration), on test les fichiers des modules après la normalisation.
+
+
 ### (technique) Représenter vtkConfiguration sous forme de XML
 * il faudrait compléter la configuration pour pouvoir se passer de gérer les Excels sous Git (Title, Comment, ReferencesGUID, ...)
 * Il faudra ajouter un paramètre par module pour définir la méthode par défaut éventuellement (pour ajouter l'attribut à l'export ou à l'import)
