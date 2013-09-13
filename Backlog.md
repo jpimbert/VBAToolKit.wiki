@@ -78,6 +78,63 @@ Un autre post-traitement possible est l'insertion de la ligne de spécification 
 * Ce serait une version 2.0 de vtkConfiguration, il faudra tester la compatibilité ascendante (garder des templates de tests dans les deux versions) - inutile en fait mais permettra de mettre au point le procédé de compatibilité ascendante
 * Cette configuration pourrait contenir aussi un nom de template de fichier (sans macros, ni formulaires) à partir desquels regénérer les versions DEV et Delivery, pour les projets qui ont besoin de feuilles Excel particulières
 
+Structure de la feuille XML
+
+* Racine : "vtkConfigurationsSheet"
+
+	Propriétés  
+	-> version de la feuille  
+        -> titre (nom du workbook de DEV)     
+	-> Nom du projet ?  
+	-> Commentaire ?  
+
+Sous éléments
+
+* Les références  
+-> Nom (facultatif)    
+-> GUID  
+-> path (facultatif, mais VBAToolKit n'a pas de GUID)  
+
+* Les configurations  (à partir du configuration manager)  
+ -> nom  
+ -> nom du project Excel  
+ -> nom du template éventuel
+
+* Modules (à partir du configuration manager)  
+ -> nom du module  
+ -> chemin du fichier pour la configuration1
+ -> chemin du fichier pour la configuration2
+ -> etc (chemins vide si le module n'est pas dans la configuration)
+
+TODO
+
+Export :
+* Ecrire une fonction qui prend en paramètre un projet DEV et fait une feuille XML avec la structure ci-dessus.
+
+	* Test
+		* Générer un fichier XML à partir d'un projet DEV template.
+		* Lire le fichier XML avec MSXML et vérifier qu'on a tout.
+
+Import
+* Ecrire une fonction qui prend un fichier XML et le convertit en un workbook de DEV rempli des bonnes infos
+    * Trouver la configuration de DEV parmi toutes les configurations du XML (suggestion : celle dont le nom est la même que celle du workbook de DEV, dans la propriété "Titre", ou celle qui contient tous les modules)
+    * Créer un workbook du nom de cette configuration, rajouter une worksheet, l'initialiser (le "initializeWorksheet" de vtkConfigurationManager marche pour un nom de projet donné, il faut peut-être mettre un paramètre optionnel dans initializeWorksheet pour permettre de ne pas créer les colonnes de configuration DEV et Delivery avec les noms par défaut).
+    * Parcourir l'arbre XML et remplir le configuration manager attaché au projet
+
+        * Tests
+            * Tester le titre du workbook de DEV, la version de vtkConfigurations (1.0 par exemple), les références activées  
+            * Tester les valeurs des attributs du configuration manager attaché au projet (modules, paths des modules pour les différentes configurations, etc).
+            * Importer une feuille XML, l'exporter à nouveau : elle doit être la même à l'arrivée qu'au départ
+            * Exporter une feuille XML, l'importer à nouveau : le configuration manager doit être rempli des mêmes informations à l'arrivée qu'au départ
+
+
+Ensuite
+* Vérifier que le prep run marche bien  
+* Regéner l'add-in  
+* Vérifier le prep run marche bien avec le nouveau add-in  
+* Documenter les features dans le wiki
+            
+
 ### Lancer seulement les tests de la classe Tester active d'un clic sur un bouton
 #### Lancer seulement les tests d'une liste de classes Tester. Peut remplacer l'item précédent (possibilité d'une liste ne contenant qu'un seul module) ou être en plus.
 
