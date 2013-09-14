@@ -56,7 +56,7 @@ Un autre post-traitement possible est l'insertion de la ligne de spécification 
 			* Un seul test : faire un fichier avec les Strings de la fonction d'avant, et un autre avec les résultats qu'on attend. Comparer les 2 fichiers, où les Strings du contenu de ces 2 fichiers.
 
 
-	* Hardcoder les listes de variables et de séparateurs de VBAToolKit quelque part (probablement dans le module où on a écrit les fonctions)
+	* Hardcoder les listes de variables et de séparateurs de VBAToolKit quelque part (dans un module séparé, facilement accessible au développeur en fonction des projets)
 
 
 	* Décider si on intègre la fonction de normalisation directement dans "exportConfiguration" ou si on normalise tous les fichiers dans un second temps.
