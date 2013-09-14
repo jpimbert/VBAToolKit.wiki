@@ -32,5 +32,5 @@ The [VBAToolKit Design](vbatoolkit-design) page may help you to understand How V
     (cas particulier pour VBAToolKit, il faut rechercher l'Add-In de nom VBAToolKit.xlam dans Application.AddIns, récupérer son path pour composer le nom complet du fichier, puis faire AddFromFile dans References)
 * [Fix Git SetUp](fix-git-setup)
 * [Helpful Git Commands](helpful-git-commands)
-* [Problems with VBA](Problems-with-VBA-\(and-solutions\))
+* [Problems with VBA – and Solutions](Problems-with-VBA-—-and-solutions)
 * [Resources for VBA](Ressources-vba), and [tips for VBA configuration](vba-configuration)
