@@ -102,9 +102,9 @@ Sous éléments
 
 * Modules (à partir du configuration manager)  
  -> nom du module  
- -> chemin du fichier pour la configuration1
- -> chemin du fichier pour la configuration2
- -> etc (chemins vide si le module n'est pas dans la configuration)
+ -> chemin du fichier pour la configuration1  
+ -> chemin du fichier pour la configuration2  
+ -> etc (chemins vide si le module n'est pas dans la configuration)  
 
 TODO
 
