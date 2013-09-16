@@ -88,7 +88,7 @@ The developer may use the following **convenient functions** included in VBATool
 * `VBAToolKit.clearTestFolder` which clear the *Tests* folder, included in the teardown method of the *TesterTemplate.cls* VBAUnit class module
 
 ### Generate a Configuration
-To prepare and test a releasere, you'll have to generate the delivery configuration. Type in the following command in the immediate window of the VBA IDE. Replace SampleProject with the name of your project:
+To prepare and test a release, you'll have to generate the delivery configuration. Type in the following command in the immediate window of the VBA IDE. Replace SampleProject with the name of your project:
 
     vtkRecreateConfiguration projectName :="SampleProject",configurationName:="SampleProject"
 
