@@ -32,27 +32,25 @@ Un autre post-traitement possible est l'insertion de la ligne de spécification 
 
 #### TO DO
 
-* Méthode sans analyseur syntaxique, algorithme simple mais lourd (NB : même les commentaires sont normalisés)
+* Méthode avec analyseur syntaxique  
 
-    * Ecrire une fonction qui génère un array de String à partir d'un mot un d'un tableau de séparateurs. Ces String doivent représenter le token à filtrer. Typiquement, le mot entre une tabulation et un espace, le mot entre 2 espaces, le mot entre une tabulation et un point, un espace et un point, parenthèses, virgules, etc.
-         * idée : faire un tableau qui liste les séparateurs, générer toutes les combinaisons possibles séparateur mot séparateur à partir de ce tableau
-
-		*  Tests
-   			* avec un array de paramètres court, tester la valeur des valeurs de l'array de retour.
-    		* valeurs limites (array de séparateurs vide, string vide, etc)  
  
-
-	* Ecrire une fonction qui cherche chaque String de cet Array dans une autre String (de manière case-insensitive), et qui remplace chaque occurrence par la version en bonne casse.
-
-    	* Tests
+	* Décider d'une manière de remplir un tableau de String dans le code (l'affectation simple marche apparemment mal, il vaut mieux crééer une grosse chaîne et utiliser Split). Ce tableau sera rempli des String des mots qu'on veut normaliser, en bonne casse.  
 
 
-		 	* Appliquer la fonction sur des string courtes dont on peut expliciter l'état final attendu. Plusieurs cas :
-				* mots séparés par des espaces, des points, des retours à la ligne, des tabulations, des parenthèses, etc.)
+	* Ecrire une fonction qui prend un mot en parametre, le cherche dans le tableau insensiblemnet à la casse (utiliser UCase), et le remplace avec la bonne version si elle le trouve. Cette fonction s'appelle vtkNormalizeToken  
+
+	* Ecrire un analyseur syntaxique 
+		* L'analyseur prend une string en paramètre, identifie les token **FAIT**
+
+		* L'analyseur normalise les Token et recopie les autres  
+
 
 	* Ecrire la fonction précédente avec comme paramètre un fichier
-		* On se sert de la fonction vtkTextFileReader pour passer le fichier en String, et on traite la String comme on sait le faire.
+		* Faire ligne par ligne
+
 		* Tests
+
 			* Un seul test : faire un fichier avec les Strings de la fonction d'avant, et un autre avec les résultats qu'on attend. Comparer les 2 fichiers, où les Strings du contenu de ces 2 fichiers.
 
 
