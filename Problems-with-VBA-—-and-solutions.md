@@ -71,4 +71,4 @@
 
 **Problem** : You get an "Invalid use of property error" when setting a variable.  
 
-**Solution** : You are actually not trying to set a variable, but a proper object. To set it properly, you have to use the 'Set' statement.
+**Solution** : You are actually not trying to set a variable, but a proper object. To set it properly, you have to use the `Set` statement.
