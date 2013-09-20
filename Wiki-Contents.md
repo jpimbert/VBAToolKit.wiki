@@ -38,10 +38,6 @@ The pages of the wiki, sorted by topic rather than alphabetical order.
 
 ### Program VBAToolKit
 
-[Backlog](https://github.com/jpimbert/VBAToolKit/wiki/Backlog) Things done or still to do.
-
-[DoneDone](https://github.com/jpimbert/VBAToolKit/wiki/DoneDone) When is a functionality really finished ? 
-
 [Contribute to VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Contribute-to-VBAToolKit)
 
 [Error Management in VBAToolKit](https://github.com/jpimbert/VBAToolKit/wiki/Error-management-in-VBAToolKit)
