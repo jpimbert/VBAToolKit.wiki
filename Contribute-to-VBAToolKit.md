@@ -19,8 +19,6 @@ The [VBAToolKit Design](vbatoolkit-design) page may help you to understand How V
 * [Error Management](error-management-in-vbatoolkit)
 
 ### Méthodology
-* The current [Backlog](backlog)
-* The [Done Done](donedone) for VBAToolKit
 * [Using VBAUnit](using-vbaunit)
 
 ### Design
