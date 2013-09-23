@@ -1,5 +1,7 @@
 [Documentation en ligne de Microsoft](http://msdn.microsoft.com/en-us/library/office/) puis descendre dans "Microsoft Office 2003/Office 2003/VBA Language Reference/Microsoft Excel Visual Basic Reference/Reference"
 
+La [liste des erreurs VB](http://msdn.microsoft.com/fr-fr/library/ms234761(v=vs.90).aspx)
+
 La [grammaire de VB](http://msdn.microsoft.com/fr-fr/library/aa711636(v=vs.71\).aspx) sur le site de Microsoft.
 
 [Le tutoriel de Pearson pour les événements Excel](http://www.cpearson.com/excel/Events.aspx)
