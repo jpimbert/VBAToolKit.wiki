@@ -7,9 +7,9 @@ The casing it chooses depends on the first occurrence of the identifier found by
 This is an annoying feature when working with version control, as the diffs are polluted by casing changes.
 
 ### The solution
-VBAToolKit has a function to normalize the casing of identifiers in a VBA source file, and automatically normalizes the source files of the modules it exports when saving.
+VBAToolKit has a function to normalize the casing of identifiers in a VBA source file, and automatically normalizes the source files of the modules it exports when saving.  
 
-### How it works.
+### How it works
 VTK stores a list of identifiers with the desired casing.  
 
 An identifier is a token composed of alphanumeric characters and underscores that has to start with a letter.  
@@ -18,7 +18,9 @@ For example :
 * in `foo(bar)`, `foo` and `bar` are identifiers. 
 * `_foobar` is not an identifier, as it starts with an underscore.  
 
-The content of the source files is put through a lexical analyzer, so that all the identifiers found are compared case-unsensitively to the list stored by VTK. If an identifier matches an element of the list, it is replaced by this element, properly cased.
+The content of the source files is put through a lexical analyzer, so that all the identifiers found are compared case-unsensitively to the list stored by VTK. If an identifier matches an element of the list, it is replaced by this element, properly cased.  
+
+**Comments** and **strings** in the code (between quotes) are left untouched. A word in a comment or a string matching an identifier in the list will have its casing left as is.
 
 ### Manage the list
 The list is stored in the module `vtkNormalize` of VBAToolKit. It is stored as a String where the identifiers are separated by commas.  
