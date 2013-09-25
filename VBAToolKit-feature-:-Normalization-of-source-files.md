@@ -7,8 +7,8 @@ The casing it chooses depends on the first occurrence of the identifier found by
 This is an annoying feature when working with version control, as the diffs are polluted by casing changes.
 
 ### The solution
-VBAToolKit has a function to normalize the casing of identifiers in a VBA source file.
-When saving, the modified modules of a VTK project are exported, then the source files are normalized.
+VBAToolKit has a function to normalize the casing of identifiers in a VBA source file.  
+VBAToolKit automatically normalizes the modules it exports when saving.
 
 ### How it works.
 VTK stores a list of identifiers with the desired casing.  
