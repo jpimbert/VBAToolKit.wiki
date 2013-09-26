@@ -27,6 +27,8 @@ The pages of the wiki, sorted by topic rather than alphabetical order.
 
 [Automatic Export of modules](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Automatic-Export-of-modules)
 
+[Normalization of source files](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Normalization-of-source-files)
+
 ### Understanding VBAToolKit
 
 [VBAToolKit Design](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-Design)
