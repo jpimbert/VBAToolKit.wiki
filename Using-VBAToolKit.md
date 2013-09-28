@@ -82,10 +82,8 @@ The project subfolder *Tests* is dedicated to receive files needed for or create
 The developer may use the following **convenient functions** included in VBAToolkit:  
 * `VBAToolKit.vtkTestPath` which gives the testPath of the current active project **TO BE CONFIRMED, and tested**
 * `VBAToolKit.getTestFileFromTemplate` which copies a file from the *Templates* folder to the *Tests* folder, and optionally open the file as an Excel Workbook
-
-**To be implemented later**:  
 * `VBAToolKit.getTestFolderFromTemplate` which copies a folder including its content from the *Templates* folder to the *Tests* folder
-* `VBAToolKit.clearTestFolder` which clear the *Tests* folder, included in the teardown method of the *TesterTemplate.cls* VBAUnit class module
+* `VBAToolKit.resetTestFolder` which clear the *Tests* folder, included in the teardown method of the *TesterTemplate.cls* VBAUnit class module
 
 ### Generate a Configuration
 To prepare and test a release, you'll have to generate the delivery configuration. Type in the following command in the immediate window of the VBA IDE. Replace SampleProject with the name of your project:
