@@ -29,6 +29,8 @@ The pages of the wiki, sorted by topic rather than alphabetical order.
 
 [Normalization of source files](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Normalization-of-source-files)
 
+[Export a project's configuration manager as XML](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Export-a-project's-configuration-manager-as-XML)
+
 ### Understanding VBAToolKit
 
 [VBAToolKit Design](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-Design)
