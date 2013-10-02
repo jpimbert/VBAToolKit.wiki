@@ -1,4 +1,3 @@
-
 VBAToolKit can export a project's configuration manager in a  XML file.  
 
 **The final aim is to totally get rid of the Excel file and of the vtkConfigurations sheet.**
@@ -60,5 +59,7 @@ This file contains an XML DOM. It is currently organized as follows (tokens in `
 
 
 ### Notes
+
+* For now, this feature is not enabled in newly created VBAToolKit projects, and must be activated manually.
 
 * The organization of the file is bound to change in the near future.
