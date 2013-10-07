@@ -60,6 +60,6 @@ This file contains an XML DOM. It is currently organized as follows (tokens in `
 
 ### Notes
 
-* For now, this feature is not enabled in newly created VBAToolKit projects, and must be activated manually.
+* This feature is enabled by default in newly created VBAToolKit projects.
 
 * The organization of the file is bound to change in the near future.
