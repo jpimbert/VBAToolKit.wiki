@@ -59,6 +59,14 @@ Another problem is to temporarily checkout to another existing branch but keep s
 `git checkout <branch> -- <filePath>`
 
 ***
+### Relocate a branch HEAD to another commit
+
+We have to be on another branch to do this
+
+    git branch -f <branch> <commit-number>`
+    git push -f origin <branch>`
+
+***
 ### Return to a version
 1. Clone the project to local directory if he don't exist , ou if you have a problem with git GUI.
 2. ##  cd.." project directory"
