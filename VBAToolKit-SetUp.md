@@ -36,11 +36,12 @@ You can download the executable Setup file from http://www.mztools.com/v3/downlo
 ### VBA Toolkit (for Office 2007-2010)
 1. Download the [last stable version of VBAToolKit](https://github.com/jpimbert/VBAToolKit/raw/publication/Delivery/VBAToolKit.xlam). ![Xlam icon](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/Xlam.png)
 
-2. Move _VBAToolKit.xlam_ in the relevant Microsoft Add-Ins folder. For Office2007 and WinXP: _C:/Documents and Settings/xxx/Application Data/Microsoft/AddIns_ if you want VBAToolkit to be available for your user account or _C:\Program Files\Microsoft Office\Office 12\Library_ for Office2007 and WinXP if you want VBAToolkit to be available to every user on the system (you'll need to have admin rights) 
+2. Move _VBAToolKit.xlam_ in the relevant Microsoft Add-Ins folder. For WinXP: _C:/Documents and Settings/\<UserName\>/Application Data/Microsoft/AddIns_ if you want VBAToolkit to be available for your user account or _C:/Program Files/Microsoft Office/\<OfficeVersion\>/Library_ if you want VBAToolkit to be available to every user on the system (you'll need to have admin rights). For Windows 7: _C:/Users/\<UserName\>/AppData/Roaming/Microsoft/AddIns_ if you want VBAToolkit to be available for your user account or _C:/Program Files (x86)/Microsoft Office/\<OfficeVersion\>/Library_ if you want VBAToolkit to be available to every user on the system (you'll need to have admin rights).  
+Replace \<UserName\> by the session name of the user and \<OfficeVersion\> by the internal name of your Office version : _Office11_ for Office 2003, _Office12_ for Office 2007 and _Office14_ for Office 2010.
 
 3. Open Excel and click on the Office Button at the top left of the Excel Windows, Then Click on **Excel Options** on the popup window to Open the Excel Options Window
 
-4. For **Excel 2010**, go to the Macro Parameters and authorize the Access to VBA Model Object ![Excel Macro Parameters](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/Param-Excel-1.png)
+4. For **Excel 2007** or **Excel 2010**, go to the Macro Parameters and authorize the Access to VBA Model Object ![Excel Macro Parameters](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/Param-Excel-1.png)
 
 4. Select Add-Ins then select **Manage Excel Add-Ins** and press **Go** ![Excel Add-Ins](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ExcelAddIns.png)
 
