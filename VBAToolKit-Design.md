@@ -65,4 +65,7 @@ If the module loop is limited to modules defined for a configuration, the module
     next
 
 ### Naming Rules
-To be defined
+
+Variables, Subroutines, Functions and Methods are named following the lowerCamelCase convention.
+
+Private variables names have to be prefixed by "m_". It is recommended to always access private variables through getter/setter methods.
