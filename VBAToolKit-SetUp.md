@@ -16,7 +16,7 @@ You can download the executable Setup file from http://git-scm.com/download/win
 
 When setting up Git, choose one of the option `Run Git from the Windows Command Prompt` or `Run Git and included Unix tools from the Windows Command Prompt` if you want VBAToolKit to nicely interact with Git. The safer option is to choose `Run Git from the Windows Command Prompt`. You could also install [Cygwin](http://www.cygwin.com) on your PC to get full capabilities of Unix tools from the Windows Command Prompt.
 
-![git-setup-1](https://f.cloud.github.com/assets/5462553/1435535/4561fa00-4142-11e3-9336-b0e41602e070.png)
+![Configuring Git environment](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/Git-Setup-1.png)
 
 VBA language and VBA projects are not cross platform. Choose the `Checkout as-is, Commit as-is` option.
 
