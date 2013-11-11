@@ -1,4 +1,3 @@
-
 VBAToolKit is able to recreate the Excel file corresponding to a configuration.  
 
 #### What it does (from a user point of view)
@@ -15,9 +14,9 @@ When asked to recreate a configuration, VBAToolKit creates an Excel file :
 
 * whose file type is consistent with the extension indicated in the path (for example, a `.xlam` configuration will be recreated as an Excel add-in)
 
-The recreation of configurations is accessible via a form that can be viewed by clicking the according button in the VBAToolKit ToolBar.  
+The recreation of configurations is accessible via a form that can be viewed by clicking the according button in the VBAToolKit ToolBar ![Recreate Configuration Icon](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationToolBarIcon.png).  
 It is possible to create either a single configuration, either every configuration except the one selected. This is handy when we don't want to recreate the DEV configuration we are working on.  
-
+![Empty Recreate Configuration User Form](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationUserForm.png)  
 It is impossible to recreate a configuration corresponding to an open Excel workbook.
 
 
