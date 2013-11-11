@@ -23,7 +23,14 @@ When both fields are filled, the *Create* button is enabled on which you can cli
 * the **project folder structure**
 * a **development configuration** initialized with VBAUnit modules
 * an empty **delivery configuration**
-* an initialized **Git repository** (if Git is installed)
+* an initialized **Git repository** (if Git is installed)  
+
+### Recreate a Configuration
+Click on the *Recreate Configuration* icon of the VBAToolKit toolbar ![Recreate Configuration Icon](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationToolBarIcon.png)  
+The *Recreate Configuration* dialog box is displayed. You have to select a configuration in the combo list and choose to recreate only the selected configuration or all the configurations but the one selected.  
+![Empty Recreate Configuration UserForm](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationUserForm.png)  
+Be sure that the Excel workbooks for the configurations to recreate are not opened, then click on *Create Configuration* button.  
+![Error displayed when workbook is open](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ErrorConfigurationRecreation.png)
 
 ### Manage Configurations
 The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkConfigurations* (the **Configuration Sheet**).  
