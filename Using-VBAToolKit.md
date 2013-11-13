@@ -112,3 +112,6 @@ Then type in the following command in the immediate window
 When a developer works on its project with the VBA IDE, its code may crash (yes, sometimes your code may crash while developing it!) and VBA has to be reset. Such a reset deactivates the VBAToolKit toolbar located in the VBA IDE.  
 The VBAToolKit toolbar is duplicated in Excel from which it may also be used (in the *Add-Ins* Ribbon in Office 2007).  
 You can also reactivate the VBAToolKit toolbar in VBA IDE by clicking the reactivate button ![Reactivate button](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ReactivateVBIDEToolbar.png).
+
+### Hidden Capabilities
+Some capabilities are presently reachable only by hacking ways. More on the [Hidden Capabilities page](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Hidden-Capabilities).
