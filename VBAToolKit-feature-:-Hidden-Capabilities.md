@@ -2,4 +2,14 @@ Some capabilities are not yet integrated on the user interface of VBAToolKit but
 
 ### List of references name and GUID
 
-It's possible the get the name and GUID of references of the Active Workbook by running the subroutine `vtkDisplayActivatedReferencesGuid` of the `vtkProjectCreationUtilities` module. 
+It's possible the get the name and GUID of references of the Active Workbook by running the subroutine `vtkDisplayActivatedReferencesGuid` of the `vtkProjectCreationUtilities` module.
+
+### Initialize a configuration sheet
+
+In the process to convert an Excel Workbook to a VBAToolKit project, one step is to create a configuration sheet. It's possible to do it with the subroutine `vtkInitializeConfigurationForActiveWorkBook` of the `vtkConfigurationManagers` module. This subroutine:
+* does nothing if the active workbook already contains a vtkConfiguration worksheet
+* initialize the worksheet with all VBA modules contained in the workbook
+* manage VBAUnit, Tester class and standard modules appropriately
+* the suffix "_DEV" is appended to the project name
+* the Excel workbook is saved as a new file with DEV appended to the name
+* the Delivery version is described in configuration but not created
