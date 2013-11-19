@@ -24,7 +24,7 @@ When a user wants VBAToolKit to recreate a particular configuration in a particu
 
 ### Modification of the file  
 
-For now, this file has to edited by hand. It embeds a DTD that allows to check its format before loading it. ** The main thing to be careful about is the ID attributes of the different objects : each object must have a unique ID. ** The convention so far is to call a module `mXX` and a configuration `cXX`, where `XX` is the next index available in the category.
+For now, this file has to edited by hand. It embeds a DTD that allows to check its format before loading it. **The main thing to be careful about is the ID attributes of the different objects : each object must have a unique ID.** The convention so far is to call a module `mXX` and a configuration `cXX`, where `XX` is the next index available in the category.
 
 ***
 
