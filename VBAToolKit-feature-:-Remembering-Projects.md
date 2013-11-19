@@ -1,6 +1,8 @@
 VBAToolKit keeps a list of the projects it manages.  
 
-This list is an XML file, located by default in the same folder than the VBAToolKit add-in, and called by default `VBAToolKit.xml`.
+This list is an XML file :
+* located by default in the same folder than the VBAToolKit add-in  
+* called by default `VBAToolKitProjects.xml`.  
 
 **VBAToolKit only sees the projects listed in this file.**
 
