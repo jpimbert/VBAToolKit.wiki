@@ -22,7 +22,13 @@ It is impossible to recreate a configuration corresponding to an open Excel work
 
 #### How it does it (from a programmer point of view)
 
-VBAToolKit gets all the information needed via the `vtkConfigurationManager` object corresponding to the given project.
+* Firstly, VBAToolKit gets the list of projects and their respective location information from the "remembered projects" file, described [here](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Remembering-Projects). The module dedicated to this purpose is `vtkProjects`.
+
+* Then, it uses this information to compute the location the [XML description file](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-XML-Project-Description) that describes the wanted project.
+
+* VBAToolKit then creates a dedicated `vtkConfigurationManager` object to read from the file and get the project information.
+
+* The `vtkRecreateConfiguration` function uses the information found in the XML file and the modules found at the paths indicated in the XML file.
 
 The `vtkRecreateConfiguration` function creates a `Workbook` object, fills it with the relevant data (modules, project title, etc), and saves it at the indicated path, with the relevant fileformat.
 
@@ -36,4 +42,17 @@ The filetypes corresponding to the extensions are :
 	xla  -> xlAddIn
 	xls  -> xlExcel8
 
-NB : There is currently an issue with the xla format, that should be corrected soon.
+#### Tips about the UserForm
+
+* A green path indicates a valid path.
+	*  for a **folder** or a **template**, it indicates that **the object exists in the file system**.
+	* for an **XML file**, it indicates that **the file exists ad is loadable without problems**, that is to say : is compliant with the embedded DTD.
+	
+* A red path indicates that the object does not exist in the file system.
+
+* An orange path is only used for XML files : it indicates that **the file could be found but could not be loaded** : there is a problem, probably with the DTD. In the near future, a button to diagnose the problem could be put near the text field.
+
+* The `Create Configuration` button will only be enabled if :
+	* a project is selected
+	* a configuration is selected
+	* the template (if any) needed for creating the configuration can be found.
