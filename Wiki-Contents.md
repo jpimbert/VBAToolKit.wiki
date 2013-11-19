@@ -31,6 +31,10 @@ The pages of the wiki, sorted by topic rather than alphabetical order.
 
 [Export a project's configuration manager as XML](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Export-a-project's-configuration-manager-as-XML)
 
+[XML Project Description](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-XML-Project-Description)
+
+[Remembering Projects](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-feature-:-Remembering-Projects)
+
 ### Understanding VBAToolKit
 
 [VBAToolKit Design](https://github.com/jpimbert/VBAToolKit/wiki/VBAToolKit-Design)
