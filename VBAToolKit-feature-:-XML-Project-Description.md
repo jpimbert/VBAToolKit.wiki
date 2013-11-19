@@ -54,12 +54,16 @@ For now, the XML file has to edited by hand. It embeds a DTD that allows to chec
 ]>
 <vtkConf>
 
+    <!-- INFO OBJECT -->
+
     <info>
         <vtkConfigurationsVersion>1.0</vtkConfigurationsVersion>
         <projectName>TestProject1</projectName>
     </info>
 
+
     <!-- CONFIGURATION OBJECTS -->
+
     <configuration cID="c01">
         <name>TestProject1</name>
         <path>Delivery\TestProject1.xlam</path>
@@ -75,7 +79,9 @@ For now, the XML file has to edited by hand. It embeds a DTD that allows to chec
 	<comment>comment dev</comment>
     </configuration>
 
+
     <!-- MODULE OBJECTS -->
+
     <module mID="m1">
         <name>VbaUnitMain</name>
         <modulePath confId="c02">Source\VbaUnit\VbaUnitMain.bas</modulePath>
@@ -166,7 +172,9 @@ For now, the XML file has to edited by hand. It embeds a DTD that allows to chec
         <modulePath confId="c02">Source\VbaUnit\TestSuiteManager.cls</modulePath>
     </module>
 
+
     <!-- REFERENCE OBJECTS -->
+
     <reference confIDs="c01 c02">
         <name>Scripting</name>
         <guid>{420B2830-E718-11CF-893D-00A0C9054228}</guid>
