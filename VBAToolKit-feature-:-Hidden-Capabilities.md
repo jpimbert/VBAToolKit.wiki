@@ -16,3 +16,12 @@ In the process to convert an Excel Workbook to a VBAToolKit project, one step is
 * the suffix "_DEV" is appended to the project name
 * the Excel workbook is saved as a new file with DEV appended to the name
 * the Delivery version is described in configuration but not created
+
+### Verify configurations
+
+It's possible to verify the configurations description of the current VTK project with the subroutine `vtkVerifyConfigurations ` of the `vtkConfigurationManagers` module. The performed verifications are:
+* All configuration pathes are reachable
+* All modules listed in a configuration description are existing in the configuration
+* All modules really present in a configuration are described in the description with non null path
+* All modules pathes are reachable
+* Each code module implemented in a configuration is the same as the source code module
