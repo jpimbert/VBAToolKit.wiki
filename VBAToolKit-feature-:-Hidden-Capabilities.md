@@ -21,6 +21,10 @@ In the process to convert an Excel Workbook to a VBAToolKit project, one step is
 
 It's possible to verify the configurations description of the current VTK project with the subroutine `vtkVerifyConfigurations ` of the `vtkConfigurationManagers` module. The performed verifications are:
 * All configuration pathes are reachable
+* It's possible to open all configuration workbooks
+* Each configuration project name is set accordingly to the projectName property
+* Each configuration workbook title is set accordingly to the projectName property
+* Each configuration workbook comment is set accordingly to the comment property
 * All modules listed in a configuration description are existing in the configuration
 * All modules really present in a configuration are described in the description with non null path
 * All modules pathes are reachable
