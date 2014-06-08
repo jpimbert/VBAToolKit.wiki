@@ -39,22 +39,22 @@ The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) 
 Each column starting with column B describes a configuration:  
 * The configuration name on the first line
 * The Excel workbook path containing this configuration on the second line
+* The VBA project name of this configuration on the third line (default is the configuration name), this information is also visible in the Title field of the Summary sheet of the property window of the Excel file
+* An optional comment for this configuration on the fourth line; this information is visible in the Comment field of the Summary sheet of the property window of the Excel file
 * A list of module source code pathes on the following lines
 
 You can freely add, delete and modify configurations in the Configuration Sheet. Be careful to always have a development configuration with a standard name *SampleProject_DEV* and with a standard Excel workbook *Project/SampleProject_DEV.xlsm*; the Configuration Sheet is located in this configuration.  
-The VBA project contained in an Excel workbook takes the name of the configuration.
 
 **To be implemented later**:  
 * Manage the type of configuration (Excel 2003, 2007, Add-In 2003, 2007)
 * Use a specific Excel template to generate the configuration
-* Description of the configuration used to generate it (description field of the Add-In)
 * Convenient toolbar button and UserForm to manage configurations
 
 ### Manage Modules
 The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkConfigurations* (the **Configuration Sheet**).  
 ![Configuration Sheet](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ConfigurationSheet.png)
 
-Each row starting with row 3 describes a module:  
+Each row starting with row 5 describes a module:  
 * The module name on the first column
 * The path of the source code module text file to be used with each configuration in the following columns
 
