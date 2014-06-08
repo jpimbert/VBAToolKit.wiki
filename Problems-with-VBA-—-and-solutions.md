@@ -1,3 +1,9 @@
+### Define a default member of class
+
+**Problem** : There is a "Default" command in VB but not in VBA 
+
+**Solution** : In the text export of the VBA class (.cls) add a line "Attribute projectName.VB_UserMemId = 0" as the first line of the default member, or the Get member of the default property. Then re-import the modified text class.
+
 ### Severe Crash of Excel
 
 **Problem** : During programming, it is possible to experience a severe crash and get a corrupted Excel File after the crash.
