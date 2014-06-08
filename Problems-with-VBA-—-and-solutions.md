@@ -1,3 +1,9 @@
+### The modified modules are not automatically exported when the DEV project is saved
+
+**Problem** : Sometimes, the BeforeSave event is not fired and the handler in ThisWorkBook module is not called
+
+**Solution** : First, all modules are now exported instead of only the modified ones in the default event handler. Second, look frequently at the modified source files in GitGui to check that all the modified modules are exported. Third, when the problem occurs, simply exit from Excel then restart it ; the events will be fired again.
+
 ### Define a default member of class
 
 **Problem** : There is a "Default" command in VB but not in VBA 
