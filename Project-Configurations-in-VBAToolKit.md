@@ -14,7 +14,7 @@ The `vtkConfigurations` worksheet is layed out in such a way that :
 
 At the intersection between a configuration column and a module row, you can find the path of the **source file** of the module for this configuration.
 
-This means that **in distinct configurations, the same module can have disctinct source files, and therefore different code.**
+This means that **in distinct configurations, the same module can have distinct source files, and therefore different code.**
 
 #### Adapting to the usage
 
@@ -37,3 +37,16 @@ As explained in the previous section, to each deployment its configuration.
 
 For a certain deployment, VBAToolKit will create an Excel workbook from the source files listed in the chosen configuration.
 
+## The `vtkReferences` sheet
+
+This sheet lists all the configurations and references of a VBAToolKit project.  
+
+a reference is a link to a library in VBA projects.  
+
+The `vtkReferences` worksheet is layed out in such a way that :  
+
+* a **configuration** corresponds to a **column**, linked to the vtkConfigurations sheet,  
+
+* a **reference** corresponds to a **row**.
+
+At the intersection between a configuration column and a reference row, you can find a **X** if the reference is used by this configuration.
