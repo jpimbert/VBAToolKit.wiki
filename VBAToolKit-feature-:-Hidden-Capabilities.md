@@ -16,6 +16,7 @@ In the process to convert an Excel Workbook to a VBAToolKit project, one step is
 * the suffix "_DEV" is appended to the project name
 * the Excel workbook is saved as a new file with DEV appended to the name
 * the Delivery version is described in configuration but not created
+* the reference sheet is created and initialized according to the actual references
 
 ### Verify configurations
 
