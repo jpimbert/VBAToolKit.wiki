@@ -73,6 +73,26 @@ The standard extensions for module source code text files are:
 **To be implemented later**:  
 * Convenient toolbar button and UserForm to manage modules
 
+### Manage References
+The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkReferences* (the **Reference Sheet**).  
+![Reference Sheet](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ReferenceSheet.png)
+
+Each row starting with row 2 describes a reference:  
+* The reference name on the first column
+* The reference GUID on the second column, if relevant
+* The Reference Path (absolute, or relative to the standard Microsoft Add-In users's folder) only if the reference has no GUID
+* A **X** in the following columns if the reference must be added to the corresponding configuration
+
+the standard Microsoft Add-In users's folder is _Application Data\Microsoft\AddIns_ in the user's home folder.  
+
+To add references proceed as follow:  
+* Add the references to the development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*)  using the command _References_ of the _Tools_ menu of the VBA Editor
+* Save this workbook; this forces the Reference Sheet update
+* The new references are now added to the Reference Sheet; just add a Uppercase **X** in the column of the configuration you want to use the références
+
+**To be implemented later**:  
+* Convenient toolbar button and UserForm to manage references
+
 ### Export Modules
 This feature is automatic for the Excel workbook development configuration. Each time you save your work, for example with `Ctrl-S`, the modified VBA component are exported according to the pathes in the *Configuration Sheet*.  
 This feature needs an event handler *BeforeSave* added to the *ThisWorkbook* VBA class module of the development Excel workbook. This class module is specific to the development configuration, so it is exported to the *Source/ConfTest* standard path. **Be careful**, if your delivery configuration needs a *ThisWorkbook* class module, it will be different and must be exported in the *Source/ConfProd* standard path.
