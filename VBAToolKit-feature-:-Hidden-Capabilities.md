@@ -30,3 +30,5 @@ It's possible to verify the configurations description of the current VTK projec
 * All modules really present in a configuration are described in the description with non null path
 * All modules pathes are reachable
 * Each code module implemented in a configuration is the same as the source code module
+* All references listed in a configuration description are existing in the configuration
+* All references really present in a configuration are described in the description
