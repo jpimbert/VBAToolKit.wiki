@@ -26,6 +26,7 @@ It's possible to verify the configurations description of the current VTK projec
 * Each configuration project name is set accordingly to the projectName property
 * Each configuration workbook title is set accordingly to the projectName property
 * Each configuration workbook comment is set accordingly to the comment property
+* All configuration template path is reachable
 * All modules listed in a configuration description are existing in the configuration
 * All modules really present in a configuration are described in the description with non null path
 * All modules pathes are reachable
