@@ -27,13 +27,20 @@ When both fields are filled, the *Create* button is enabled on which you can cli
 
 ### Recreate a Configuration
 Click on the *Recreate Configuration* icon of the VBAToolKit toolbar ![Recreate Configuration Icon](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationToolBarIcon.png)  
-The *Recreate Configuration* dialog box is displayed. You have to select a configuration in the combo list and choose to recreate only the selected configuration or all the configurations but the one selected.  
-![Empty Recreate Configuration UserForm](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationUserForm.png)  
-Be sure that the Excel workbooks for the configurations to recreate are not opened, then click on *Create Configuration* button.  
-![Error displayed when workbook is open](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ErrorConfigurationRecreation.png)
+The *Recreate Configuration* dialog box is displayed. You have to Browse an XML configuration file in the *XML Configuration File* field then choose at least one configuration to recreate. When both are done, the *Create Configuration* button is enabled on which you can click to recreate the configuration Excel workbooks.  
+![Empty Recreate Configuration UserForm](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationForm-Empty.png)     ![Completed Recreate Configuration UserForm](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/RecreateConfigurationForm-Full.png)  
+Be sure that the Excel workbooks for the configurations to recreate are not opened before clicking on *Create Configuration* button.  
+![Error displayed when workbook is open](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ErrorConfigurationRecreation.png)  
+All configurations are recreated according to the configuration parameters read in the *XML Configuration File*:
+* from a fresh new Excel workbook, or from a **Template**
+* with **Project Name**, **Title**, and **Comment** initialized
+* saved on the proper **path** relative to the root path of the project
+* all these parameters are duplicated in the **vtkConfigurations** and **vtkReferences** sheet of the *Development configuration Excel workbook*. These sheets are regenerated when the development configuration Excel workbook is recreated.
+
+The *XML configuration file* is named like the project and is located in the Project folder (*Project\SampleProject.xml*) near the development configuration Excel workbook.  
 
 ### Manage Configurations
-The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkConfigurations* (the **Configuration Sheet**).  
+The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet named *vtkConfigurations* (the **Configuration Sheet**). The content of this sheet is automatically saved in the *XML Configuration File*.  
 ![Configuration Sheet](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ConfigurationSheet.png)
 
 Each column starting with column B describes a configuration:  
@@ -50,7 +57,7 @@ You can freely add, delete and modify configurations in the Configuration Sheet.
 * Convenient toolbar button and UserForm to manage configurations
 
 ### Manage Modules
-The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkConfigurations* (the **Configuration Sheet**).  
+The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkConfigurations* (the **Configuration Sheet**). The content of this sheet is automatically saved in the *XML Configuration File*.    
 ![Configuration Sheet](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ConfigurationSheet.png)
 
 Each row starting with row 6 describes a module:  
@@ -73,7 +80,7 @@ The standard extensions for module source code text files are:
 * Convenient toolbar button and UserForm to manage modules
 
 ### Manage References
-The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkReferences* (the **Reference Sheet**).  
+The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkReferences* (the **Reference Sheet**). The content of this sheet is automatically saved in the *XML Configuration File*.  
 ![Reference Sheet](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ReferenceSheet.png)
 
 Each row starting with row 2 describes a reference:  
