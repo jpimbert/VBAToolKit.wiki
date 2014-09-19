@@ -86,6 +86,7 @@ We have to be on another branch to do this
 * `git status` to get change maded
 * `git commit -m "message without space" -a` commit change and index files
 * `git push` publish the new version
+* `git remote prune origin` propagate the branch deletion from the remote origin to the local repository
 
 ***
 ### Remove commit
