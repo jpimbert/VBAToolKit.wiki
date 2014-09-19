@@ -86,7 +86,7 @@ The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) 
 Each row starting with row 2 describes a reference:  
 * The reference name on the first column
 * The reference GUID on the second column, if relevant
-* The Reference Path (absolute, or relative to the standard Microsoft Add-In users's folder) only if the reference has no GUID
+* The Reference Path (absolute, or relative to the standard Application Data users's folder) only if the reference has no GUID
 * A **X** in the following columns if the reference must be added to the corresponding configuration
 
 the standard Microsoft Add-In users's folder is _Application Data\Microsoft\AddIns_ in the user's home folder.  
