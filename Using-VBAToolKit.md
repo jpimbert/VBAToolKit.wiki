@@ -35,6 +35,7 @@ Be sure that the Excel workbooks for the configurations to recreate are not open
 All configurations are recreated according to the configuration parameters read in the *XML Configuration File*:
 * from a fresh new Excel workbook, or from a **Template**
 * with **Project Name**, **Title**, and **Comment** initialized
+* the VBA code can be protected by an optional password
 * saved on the proper **path** relative to the root path of the project
 * all these parameters are duplicated in the **vtkConfigurations** and **vtkReferences** sheet of the *Development configuration Excel workbook*. These sheets are regenerated when the development configuration Excel workbook is recreated.
 
@@ -50,9 +51,10 @@ Each column starting with column B describes a configuration:
 * The Excel workbook template path (relative to the project path) for recreating this configuration (default is to create a new workbook from scratch) on the third line
 * The VBA project name of this configuration on the fourth line (default is the configuration name), this information is also visible in the Title field of the Summary sheet of the property window of the Excel file
 * An optional comment for this configuration on the fifth line; this information is visible in the Comment field of the Summary sheet of the property window of the Excel file
+* An optional VBA code password on the sixth line
 * A list of module source code pathes on the following lines
 
-You can freely add, delete and modify configurations in the Configuration Sheet. Be careful to always have a development configuration with a standard name *SampleProject_DEV* and with a standard Excel workbook *Project/SampleProject_DEV.xlsm*; the Configuration Sheet is located in this configuration.  
+You can freely add, delete and modify configurations in the Configuration Sheet. Be careful to always have a development configuration with a standard name *SampleProject_DEV* and with a standard Excel workbook *Project/SampleProject_DEV.xlsm* path; the Configuration Sheet is located in this configuration.  
 
 **To be implemented later**:  
 * Convenient toolbar button and UserForm to manage configurations
@@ -61,7 +63,7 @@ You can freely add, delete and modify configurations in the Configuration Sheet.
 The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) contains a sheet names *vtkConfigurations* (the **Configuration Sheet**). The content of this sheet is automatically saved in the *XML Configuration File*.    
 ![Configuration Sheet](https://raw.github.com/jpimbert/VBAToolKit/publication/Documentation/Images/ConfigurationSheet.png)
 
-Each row starting with row 6 describes a module:  
+Each row starting with row 7 describes a module:  
 * The module name on the first column
 * The path (relative to the project path) of the source code module text file to be used with each configuration in the following columns
 
