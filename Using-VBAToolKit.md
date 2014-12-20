@@ -47,7 +47,7 @@ The development configuration Excel workbook (*Project\SampleProject_DEV.xlsm*) 
 
 Each column starting with column B describes a configuration:  
 * The configuration name on the first line
-* The Excel workbook path (relative to the project path) containing this configuration on the second line
+* The Excel workbook path (relative to the project path) containing this configuration on the second line. Instead of _.xls_ or _.xlsm_ extension, you can write __.&lt;xls&gt;__ and VBAToolKit will choose the proper extension according to the current Excel version you are running. Similarly, you can write __.&lt;xla&gt;__ instead of _.xla_ or _.xlam_.
 * The Excel workbook template path (relative to the project path) for recreating this configuration (default is to create a new workbook from scratch) on the third line
 * The VBA project name of this configuration on the fourth line (default is the configuration name), this information is also visible in the Title field of the Summary sheet of the property window of the Excel file
 * An optional comment for this configuration on the fifth line; this information is visible in the Comment field of the Summary sheet of the property window of the Excel file
