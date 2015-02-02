@@ -33,3 +33,12 @@ It's possible to verify the configurations description of the current VTK projec
 * Each code module implemented in a configuration is the same as the source code module
 * All references listed in a configuration description are existing in the configuration
 * All references really present in a configuration are described in the description
+
+### Get code changes
+
+* Open SynchroFFT_DEV.xls and go to "Ouvrir" on Microsoft menu.
+* Select fttSynchro.xls on Delivery repository
+* Open Visual Basic
+* On execution window, write "Debug.Print ActiveWorkbook.name". If the answer is fttSynchro.xls, that's ok, else activate fttSynchro.xls
+* On execution window, write "VBAToolKit.vtkExportConfiguration projectWithModules:=ActiveWorkbook.VBProject, projectName:="SynchroFFT", confName:="SynchroFFT", onlyModified:=False"
+* Get code changes
